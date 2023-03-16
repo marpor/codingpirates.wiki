@@ -34,11 +34,11 @@ I denne Tutorial bruger jeg version 2022.2.11f1. Der kan være forskelle hvis du
 * Vælg Core og 3D  
 ![Core/3D](https://user-images.githubusercontent.com/8584446/225713378-e7d6a6f9-926a-4381-bbb8-0695c05801b2.png)
 
-* Under Project Settings, find på et godt navn til dit projekt, jeg har kaldt mit Lights and Balls.
+* Under Project Settings, find på et godt navn til dit projekt, jeg har kaldt mit Balls2022.
 * Under Location kan du trykke på mappe ikonet
 ![Folder](https://user-images.githubusercontent.com/8584446/225714200-170649f4-4fd4-49de-93c7-d876cbd6f502.png)
 og vælge et sted på din harddisk du kan finde igen.  
-![Project Settings](https://user-images.githubusercontent.com/8584446/225713900-512e6b3b-cbe3-41c6-98c1-d491bc87adfd.png)
+![Project Settings](https://user-images.githubusercontent.com/8584446/225758416-9dd08ddc-d370-404e-81ab-9502b42a28a2.png)
 
 * Tryk Create Project  
 ![Create Project](https://user-images.githubusercontent.com/8584446/225716061-736d2f45-af2c-45d0-9b3f-3d70f9ca04bf.png)
