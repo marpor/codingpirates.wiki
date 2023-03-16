@@ -16,7 +16,7 @@ Lad os nu komme igang!
 # Start Unity
 
 * Installer Unity seneste version. Hvis altså ikke du allerede har det.
-  * Gå til <unity.com/download> og følg vejledningen der.
+  * Gå til [unity.com/download](https://unity.com/download) og følg vejledningen der.
 
 I denne Tutorial bruger jeg version 2022.2.11f1. Der kan være forskelle hvis du bruger en anden version.
 
@@ -44,7 +44,7 @@ og vælge et sted på din harddisk du kan finde igen.
 ![Create Project](https://user-images.githubusercontent.com/8584446/225716061-736d2f45-af2c-45d0-9b3f-3d70f9ca04bf.png)
 
 * Vent, mens Unity gør dit projekt klar. Det tager lidt tid...  
-![image](https://user-images.githubusercontent.com/8584446/225716259-c9e9907f-5958-4f6f-8ff7-2d1ea405773a.png)
+![Busy](https://user-images.githubusercontent.com/8584446/225758872-9ed70651-ada7-4682-b459-cea5c70e81d8.png)
 
 Du skulle nu gerne være i Unity's hoved vindue, og du er klar til at gå igang med Trin 1.
 
