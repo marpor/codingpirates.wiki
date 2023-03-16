@@ -18,7 +18,7 @@ Lad os nu komme igang!
 * Installer Unity seneste version. Hvis altså ikke du allerede har det.
   * Gå til <unity.com/download> og følg vejledningen der.
 
-I denne Tutorial bruger jeg version 2021.3.17f1. Der kan være forskelle hvis du bruger en anden version.
+I denne Tutorial bruger jeg version 2022.2.11f1. Der kan være forskelle hvis du bruger en anden version.
 
 # Lav et nyt Unity projekt
 
@@ -27,6 +27,9 @@ I denne Tutorial bruger jeg version 2021.3.17f1. Der kan være forskelle hvis du
 
 * Vælg New Project  
 ![New Project](https://user-images.githubusercontent.com/8584446/225712306-9d57cfd5-048a-4e9a-9404-d1dd6ee7d9f1.png)
+
+* _Hvis du har flere versioner af Unity Editoren installeret, så sørg for at vælge den du vil bruge fra listen i toppen:_  
+![Editor Version](https://user-images.githubusercontent.com/8584446/225758059-120c284d-6b2a-4753-b348-b75bc5ddda67.png)
 
 * Vælg Core og 3D  
 ![Core/3D](https://user-images.githubusercontent.com/8584446/225713378-e7d6a6f9-926a-4381-bbb8-0695c05801b2.png)
