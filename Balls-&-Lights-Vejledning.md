@@ -102,5 +102,18 @@ Vores scene er lidt kedelig når der ikke sker noget, så lad os prøve at få b
 * Tryk Play igen, og se hvordan din Sphere falder ned på Plane med et brag... Nej, ok braget må du tænke dig til, indtil der bliver tilføjet lydeffekter 😁   
 ![Sphere på Plane](https://user-images.githubusercontent.com/8584446/226211785-e360b540-5c81-461d-958d-7e5f9d1c1316.png)
 
+* Tryk Play igen for at stoppe afspilning.
+
+# Trin 3 - Mere gang i den
+
+Ok, det er stadig lidt kedeligt. Lad os tilføje nogle flere spheres.
+
+* Vælg din Sphere under Hierarchy
+* Tryk Ctrl+D for at duplikere (eller højreklik, og vælg Duplicate)
+* Flyt den nye sphere lidt, så den ikke ligger præcis oven i den anden.
+* Dupliker og flyt en eller flere yderligere spheres, og prøv at placere dem så det giver en fed effekt når du afspiller.
+
+![Flere spheres](https://user-images.githubusercontent.com/8584446/226212152-cab13bd6-d5bd-458a-8eea-ffe2ec471a8d.png)
+
 
 
