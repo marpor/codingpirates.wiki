@@ -1,5 +1,3 @@
-# Balls and Lights Vejledning
-
 I denne vejledning vil i komme til at lave en lille 3D scene, med bolde der falder ned og overholder fysikkens regler.
 
 For hvert trin i vejledningen, er de enkelte ting man skal gøre markeret tydeligt som dette:
