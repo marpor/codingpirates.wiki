@@ -57,12 +57,30 @@ ikonet under Hierarchy.
 * Vælg 3D Object, Sphere.
 
 Din nye sphere kan nu ses både i *Hierarchy*  
-![image](https://user-images.githubusercontent.com/8584446/225721627-a4a6d451-542e-4516-a637-159bd93094d9.png)
+![Hierarchy](https://user-images.githubusercontent.com/8584446/225721627-a4a6d451-542e-4516-a637-159bd93094d9.png)
 
 visuelt under *Scene*  
-![image](https://user-images.githubusercontent.com/8584446/225721722-1e76f00e-8afa-41d8-bdc4-86dff7fbe420.png)
+![Scene](https://user-images.githubusercontent.com/8584446/225721722-1e76f00e-8afa-41d8-bdc4-86dff7fbe420.png)
 
 og du kan se dens forskellige indstillinger under *Inspector* i højre side af Unity  
-![image](https://user-images.githubusercontent.com/8584446/225721868-3512aada-c651-46b2-8209-810e76df213e.png)
+![Inspector](https://user-images.githubusercontent.com/8584446/226210920-85d5ef1f-68ab-4920-a0dc-ab82dfd340ed.png)
+
+* Under Transform, sørg for at Position X,Y,Z står til ca. 0,2,0 som her:  
+![Transform Position](https://user-images.githubusercontent.com/8584446/226210975-9ac87a33-03ea-45ab-a696-482ea2560131.png)
+
+Du kan enten taste tallene ind, eller du kan hive i de farvede pile der vises:  
+![Sphere Manipulatorer](https://user-images.githubusercontent.com/8584446/226211069-00632957-b889-47be-a5c3-9fe86bdf0f9f.png)
+
+TIP: Hvis du holder Ctrl nede mens du trækker i pilene, vil de "snappe" til "pæne" tal.
+
+* Tilføj et Plane, som du før tilføjede en Sphere (dvs. tryk plus under Hierarchy, vælg 3D Object, Plane.
+* Sæt Position X,Y,Z til 0,-2,0
+* Klik på "Main Camera" i Hierarchy. Du får herved et preview gerne skulle se ud som dette:  
+![Main Camera Preview](https://user-images.githubusercontent.com/8584446/226211310-45fd14e4-0540-445b-b68c-b6662c907739.png)
+
+* Prøv at trykke Play 
+![Play](https://user-images.githubusercontent.com/8584446/226211356-0dcef8d8-a893-40ca-a218-86f1742a3f18.png)
+, øverst i Unity vinduet:  
+![Play Pause Menu](https://user-images.githubusercontent.com/8584446/226211343-e0ffc54d-b458-4ef8-9e4e-ea57cc027fec.png)
 
 
