@@ -46,7 +46,7 @@ og vælge et sted på din harddisk du kan finde igen.
 
 Du skulle nu gerne være i Unity's hoved vindue, og du er klar til at gå igang med Trin 1.
 
-## Trin 1
+# Trin 1 - Byg en scene
 
 * Tilføj en Sphere (kugle)
 * Tryk på 
@@ -78,9 +78,29 @@ TIP: Hvis du holder Ctrl nede mens du trækker i pilene, vil de "snappe" til "p�
 * Klik på "Main Camera" i Hierarchy. Du får herved et preview gerne skulle se ud som dette:  
 ![Main Camera Preview](https://user-images.githubusercontent.com/8584446/226211310-45fd14e4-0540-445b-b68c-b6662c907739.png)
 
-* Prøv at trykke Play 
-![Play](https://user-images.githubusercontent.com/8584446/226211356-0dcef8d8-a893-40ca-a218-86f1742a3f18.png)
-, øverst i Unity vinduet:  
+* Prøv at trykke Play ![Play](https://user-images.githubusercontent.com/8584446/226211356-0dcef8d8-a893-40ca-a218-86f1742a3f18.png), øverst i Unity vinduet:  
 ![Play Pause Menu](https://user-images.githubusercontent.com/8584446/226211343-e0ffc54d-b458-4ef8-9e4e-ea57cc027fec.png)
+
+Du skulle gerne det samme som i preview for Main Camera, blot større!
+
+* Tryk på Play igen for at slutte afspilningen, og komme tilbage til editering.  
+  **Bemærk at hvis man hopper tilbage i Scene uden at stoppe afspilning vil ens ændringer ikke blive gemt!!**  
+  Det er til gengæld en meget nem måde lige at lave små eksperimenter.
+
+# Trin 2 - Bevægelse
+
+Vores scene er lidt kedelig når der ikke sker noget, så lad os prøve at få bolden til at falde ned.
+
+* Vælg din Sphere under Hierarchy
+
+* Vælg **Add Component** i bunden af Inspector  
+![Add Component](https://user-images.githubusercontent.com/8584446/226211623-520544b5-6e3a-485e-ad37-9dd693f6e389.png)
+
+* Vælg Rigidbody. Du kan evt begynde at taste navnet "Rigidbody" ind for at finde den hurtigere.  
+![Rigidbody](https://user-images.githubusercontent.com/8584446/226211656-5e289c9b-f699-4fff-9fe6-4dd329b1eda0.png)
+
+* Tryk Play igen, og se hvordan din Sphere falder ned på Plane med et brag... Nej, ok braget må du tænke dig til, indtil der bliver tilføjet lydeffekter 😁   
+![Sphere på Plane](https://user-images.githubusercontent.com/8584446/226211785-e360b540-5c81-461d-958d-7e5f9d1c1316.png)
+
 
 
