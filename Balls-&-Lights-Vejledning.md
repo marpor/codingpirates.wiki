@@ -148,5 +148,33 @@ Prøv at afspille scenen nu. Det skulle gerne være **helt sort** nat nu.
 * Brug de farvede pile til at placere dit nye Spot light så det oplyser stedet hvor dine "bolde" falder ned.
 * Skift til at rotere, og træk i de farvede buer for at dreje lyset. Det ser som regel bedst ud hvis lyset kommer lidt fra siden, og bag kameraet. Men prøv dig frem til noget du synes ser fedt ud!  
 ![Rotate Light](https://user-images.githubusercontent.com/8584446/226478172-264df3c4-047a-45ac-bfda-9e9daad32845.png)
+
+***Tip**: Du kan bruge genvejs tasterne Q,W,E,R,T,Y til at skifte mellem de 6 forskellige værktøjer i menuen. Så tryk fx E for at skifte til Rotér, og W for at komme tilbage til flyt.*
+
 * Øg evt *Range* og *Spot Angle* i Inspector under Light  
 ![Light Settings](https://user-images.githubusercontent.com/8584446/226478532-cd1c2a0a-7c49-4f5f-9eea-e53b22098356.png)
+
+* Under Light, Shadow Type, vælg **Soft Shadows**  
+![Soft Shadows](https://user-images.githubusercontent.com/8584446/226481495-0b7b540a-04cc-4f54-ae66-3176002d0d6e.png)
+
+Du kan også justere lidt på placeringen af **Main Camera**
+
+Kameraets **Field of View** indstilling kan bruges til at "zoome". 50 grader er som regel det der ser mest naturligt ud, men her kan en mindre Field of View godt bruges.
+
+Fortsæt med at justere lys og kamera indtil du er tilfreds. Det kan for eksempel se sådan her ud:
+
+![image](https://user-images.githubusercontent.com/8584446/226480066-b7e33c09-2887-4453-b3ea-c9e6f703d5ed.png)
+
+* For dit Spot Light, sæt Color til ren rød:  
+![image](https://user-images.githubusercontent.com/8584446/226480639-dc64ae84-7553-4a0d-acdc-c9f8b0664fd4.png)
+
+* Lav en kopi af dit spot light (tryk Ctrl+D)
+* Flyt kopien en anelse til højre
+* Ændr farven til ren grøn
+* Lav en kopi mere, flyt den lidt og lav den blå
+
+Det burde se ud i stil med dette:  
+![image](https://user-images.githubusercontent.com/8584446/226481128-cda6fd2c-bcdc-4d55-88c8-691fc6f6bf97.png)
+
+Bemærk at der hvor alle tre lys rammer, er der normalt hvidt lys.
+
