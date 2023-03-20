@@ -163,7 +163,7 @@ Kameraets **Field of View** indstilling kan bruges til at "zoome". 50 grader er 
 
 Fortsæt med at justere lys og kamera indtil du er tilfreds. Det kan for eksempel se sådan her ud:
 
-![image](https://user-images.githubusercontent.com/8584446/226480066-b7e33c09-2887-4453-b3ea-c9e6f703d5ed.png)
+![image](https://user-images.githubusercontent.com/8584446/226481739-53e4a0ab-2a62-4109-8f36-d01e892cbddd.png)
 
 * For dit Spot Light, sæt Color til ren rød:  
 ![image](https://user-images.githubusercontent.com/8584446/226480639-dc64ae84-7553-4a0d-acdc-c9f8b0664fd4.png)
@@ -177,4 +177,12 @@ Det burde se ud i stil med dette:
 ![image](https://user-images.githubusercontent.com/8584446/226481128-cda6fd2c-bcdc-4d55-88c8-691fc6f6bf97.png)
 
 Bemærk at der hvor alle tre lys rammer, er der normalt hvidt lys.
+
+Når du afspiller scenen får man nogle fede farvede skygger, og boldene skifter farve når de bevæger sig gennem de forskellige lyskilder.
+
+Min version kom til at se sådan her ud, men jeg glæder mig til at se jeres!
+
+https://user-images.githubusercontent.com/8584446/226482097-979f755e-363b-42c1-8d56-67c9baa1217d.mp4
+
+Prøv gerne at tilføje flere planes, kugler og andre former!
 
