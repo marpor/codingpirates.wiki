@@ -109,7 +109,7 @@ Ok, det er stadig lidt kedeligt. Lad os tilføje nogle flere spheres.
 
 https://user-images.githubusercontent.com/8584446/226475012-ae9b44a4-eb5c-4f77-92af-6dd085331af5.mp4
 
-# Trin 4 - Lys
+# Trin 4 - Sluk lyset!
 
 Lad os prøve at gøre lyset i scenen lidt mere spændende. Som standard starter projektet med en enkelt "Directional Light" lyskilde. Den svarer lidt til hvordan lyset kommer fra solen, og belyser hele scenen jævnt fra en bestemt retning. Derudover er der lidt baggrundslys fra det Environment der er også er sat som standard.
 
@@ -130,3 +130,23 @@ Lad os slå begge dele fra, så vi "slukker lyset" helt.
 * Vælg Material "None".  
 ![Select Material](https://user-images.githubusercontent.com/8584446/226476386-ab86d87a-2766-48da-9a2a-f2b3c5dab50c.png)
 
+* Sæt Environment Lighting, *Source* til *Color*
+* Sæt Environment Lighting, *Ambient Color* til helt sort  
+![Environment Lighting](https://user-images.githubusercontent.com/8584446/226477047-26636c2d-cf34-48fe-9b65-c82b0e8a0673.png)
+* Tryk på krydset i for at lukke Lighting vinduet 
+![image](https://user-images.githubusercontent.com/8584446/226477142-ef7a7d52-c41b-4775-8fb0-039364fdbeba.png)
+
+* Klik på *Main Camera* under Hierarchy
+* I Inspector, Camera, *Clear Flags* vælg *Solid Color*  
+![Camera](https://user-images.githubusercontent.com/8584446/226477367-5dac2e67-4bfd-4578-b96d-4ba9a25d4164.png)
+
+Prøv at afspille scenen nu. Det skulle gerne være **helt sort** nat nu.
+
+# Trin 5 - Nyt lys
+
+* Under Hierarchy, Plus knappen, Light, vælg *Spot Light*
+* Brug de farvede pile til at placere dit nye Spot light så det oplyser stedet hvor dine "bolde" falder ned.
+* Skift til at rotere, og træk i de farvede buer for at dreje lyset. Det ser som regel bedst ud hvis lyset kommer lidt fra siden, og bag kameraet. Men prøv dig frem til noget du synes ser fedt ud!  
+![Rotate Light](https://user-images.githubusercontent.com/8584446/226478172-264df3c4-047a-45ac-bfda-9e9daad32845.png)
+* Øg evt *Range* og *Spot Angle* i Inspector under Light  
+![Light Settings](https://user-images.githubusercontent.com/8584446/226478532-cd1c2a0a-7c49-4f5f-9eea-e53b22098356.png)
