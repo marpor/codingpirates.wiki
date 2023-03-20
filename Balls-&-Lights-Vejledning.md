@@ -56,14 +56,8 @@ ikonet under Hierarchy.
 
 * Vælg 3D Object, Sphere.
 
-Din nye sphere kan nu ses både i *Hierarchy*  
-![Hierarchy](https://user-images.githubusercontent.com/8584446/225721627-a4a6d451-542e-4516-a637-159bd93094d9.png)
-
-visuelt under *Scene*  
-![Scene](https://user-images.githubusercontent.com/8584446/225721722-1e76f00e-8afa-41d8-bdc4-86dff7fbe420.png)
-
-og du kan se dens forskellige indstillinger under *Inspector* i højre side af Unity  
-![Inspector](https://user-images.githubusercontent.com/8584446/226210920-85d5ef1f-68ab-4920-a0dc-ab82dfd340ed.png)
+Din nye sphere kan nu ses både i *Hierarchy*, visuelt under *Scene*, og du kan se dens forskellige indstillinger under *Inspector* i højre side af Unity  
+![Editor](https://user-images.githubusercontent.com/8584446/226473780-7619475d-90e6-424a-be73-68f7931a3ae6.png)
 
 * Under Transform, sørg for at Position X,Y,Z står til ca. 0,2,0 som her:  
 ![Transform Position](https://user-images.githubusercontent.com/8584446/226210975-9ac87a33-03ea-45ab-a696-482ea2560131.png)
@@ -113,7 +107,26 @@ Ok, det er stadig lidt kedeligt. Lad os tilføje nogle flere spheres.
 * Flyt den nye sphere lidt, så den ikke ligger præcis oven i den anden.
 * Dupliker og flyt en eller flere yderligere spheres, og prøv at placere dem så det giver en fed effekt når du afspiller.
 
-![Flere spheres](https://user-images.githubusercontent.com/8584446/226212152-cab13bd6-d5bd-458a-8eea-ffe2ec471a8d.png)
+https://user-images.githubusercontent.com/8584446/226475012-ae9b44a4-eb5c-4f77-92af-6dd085331af5.mp4
 
+# Trin 4 - Lys
 
+Lad os prøve at gøre lyset i scenen lidt mere spændende. Som standard starter projektet med en enkelt "Directional Light" lyskilde. Den svarer lidt til hvordan lyset kommer fra solen, og belyser hele scenen jævnt fra en bestemt retning. Derudover er der lidt baggrundslys fra det Environment der er også er sat som standard.
+
+Lad os slå begge dele fra, så vi "slukker lyset" helt.
+
+* Vælg *Directional Light* under *Hierarchy*
+* Under *Inspector*, fjern hakket til venstre for navnet.  
+![Disable Light](https://user-images.githubusercontent.com/8584446/226475732-da6ab642-eec2-416b-8c4b-7c673a074c3a.png)
+
+* Gå ind i menuen *Window, Rendering, Lighting*  
+![Lighting Menu](https://user-images.githubusercontent.com/8584446/226475879-6f7ca245-b604-41d7-83e3-afa660250458.png)
+* Tryk på *Environment*  
+![Environment](https://user-images.githubusercontent.com/8584446/226476004-3c00e690-7b75-490f-a978-680a9cbbfbb9.png)
+* Tryk på den lille cirkel med en prik 
+![cirkel prik](https://user-images.githubusercontent.com/8584446/226476486-41675efa-ac4a-4e02-9edc-a29721d1eeac.png)
+, til højre for *Skybox Material*  
+![Skybox Material](https://user-images.githubusercontent.com/8584446/226476282-39f4a7b1-be8e-49f9-bdab-1ded8d939f33.png)
+* Vælg Material "None".  
+![Select Material](https://user-images.githubusercontent.com/8584446/226476386-ab86d87a-2766-48da-9a2a-f2b3c5dab50c.png)
 
