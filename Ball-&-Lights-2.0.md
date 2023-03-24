@@ -150,7 +150,8 @@ Du kan læse mere om de Unity ting vi bruger her:
 * Hvis du slet ikke kan se kuglerne:
     * Prøve at øge tallet vi lægger til z i koden. Det kommer lidt an på hvordan din scene er bygget op. Prøv dig frem indtil det ser godt ud.
 
-I min version ser det sådan her ud:  
+I min version ser det sådan her ud:
+
 https://user-images.githubusercontent.com/8584446/227655876-0d53a7d5-3e4b-42fd-929c-b741cb51d0fe.mp4
 
 
@@ -187,7 +188,8 @@ Der er flere ting vi kan prøve at ændre. Prøv fx at øge "mass" (dvs. hvor tu
 body.mass = 10.0f;
 ```
 
-I mit eksempel ser det sådan her ud:  
+I mit eksempel ser det sådan her ud:
+
 https://user-images.githubusercontent.com/8584446/227655847-624fb054-2317-4d00-b8b3-4291b4958bae.mp4
 
 Jeg glæder mig til at se hvordan jeres er kommet til at se ud!
