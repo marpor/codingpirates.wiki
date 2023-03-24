@@ -42,18 +42,18 @@ Koden er forudfyldt med to *funktioner*: **Start** og **Update**. Teksten marker
 
 I første omgang har vi dog brug for at få fortalt koden hvilket objekt vi gerne vil lave når man klikker på skærmen. Nemlig vores kugle / sphere.
 
-* Tilføj derfor kode før Start(), og efter den første krøllede parantes { så det kommer til at se ud som dette:
-
+* Tilføj derfor koden til venstre for **TILFØJ DENNE**, så det står på samme måde som i udsnittet her.  
 ```csharp
 public class Main : MonoBehaviour
 {
-    public Rigidbody ballPrefab;     // TILFØJ DENNE LINJE
+    public Rigidbody ballPrefab;     // TILFØJ DENNE
 
     // Start is called before the first frame update
     void Start()
     {
-...
 ```
+Altså før Start(), og efter den første krøllede parantes { så det kommer til at se ud som dette:
+
 Vi vil gerne have vores kode til at reagere når vi klikker på skærmen, det kan vi gøre ved at indsætte følgen
 
 
