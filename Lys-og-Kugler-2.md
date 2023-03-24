@@ -15,7 +15,7 @@ For at kunne redigere i C# koden skal vi have installeret Microsoft's Visual Stu
 * Hvis du vil bruge Visual Studio i mere end 30 dage, skal du logge på med en Microsoft konto.  
 *Hvis du allerede har en fra Windows, Office eller Minecraft kan du bruge den.*
 
-# Tilføj et Script
+# Trin 1 - Tilføj et Script
 
 Man kan tilføje scripts til alle spil objekter i Unity, og det virker på samme måde som vi brugte "Add Component" tidligere.
 
@@ -40,7 +40,8 @@ Visual Studio skulle gerne starte, og se ud i stil med dette:
 
 Koden er forudfyldt med to *funktioner*: **Start** og **Update**. Teksten markeret med grøn er kommentarer, der forklarer hvad de to funktioner bruges til.
 
-# Tilføj en public variabel
+# Trin 2 - Tilføj en public variabel
+
 I første omgang har vi brug for at få fortalt koden hvilket spil objekt vi gerne vil "skyde" med.
 Det kan vi gøre ved at tilføje en **public** variabel. Alle variable markeret med public bliver synlige og kan tilpasses fra Unity editoren.
 
@@ -57,7 +58,8 @@ public class Main : MonoBehaviour
 * Gem dine ændringer. Tryk Ctrl+S (Cmd+S på Mac) for at gemme.
 * Gå tilbage tilbage i Unity (Alt+Tab)
 
-## Tildel objekt til variabel
+# Trin 3 - Tildel objekt til variabel
+
 * Vælg **Main Camera** igen i Hierarchy.
 * I Inspector, under **Main (Script)** skulle du nu gerne have et nyt felt **Ball Prefab** som svarer til den linje med ```ballPrefab``` vi lige tilføjede i scriptet.  
 
@@ -72,7 +74,8 @@ public class Main : MonoBehaviour
 Det skulle gerne se sådan her ud nu:  
   ![Pasted image 20230324220939](https://user-images.githubusercontent.com/8584446/227656062-a9a9dce6-3e21-4cb8-8aca-55e7a6c92981.png)
 
-## Reager på klik
+# Trin 4 - Reager på klik
+
 Vi vil gerne have vores kode til at gøre noget når vi klikker på skærmen.
 
 * Indsæt kode der tjekker [Input.GetMouseButtonUp](https://docs.unity3d.com/ScriptReference/Input.GetMouseButtonUp.html) i Update metoden, så den kommer til at se sådan her ud:  
@@ -108,7 +111,7 @@ Du kan se alle beskeder, samt flere detaljer hvis du går ind under **Console** 
 
 Disse tal er helt anderledes end de tal vi brugte for **Position** da vi placerede vores objekter til at starte med. Så vi får brug for en måde at omregne på. Hvis man søger på nettet efter noget i stil med "**unity screen to world position**" finder man frem til at der er en funktion der hedder hedder ScreenToWorldPoint. Den skal vi bruge om lidt...
 
-# Tilføj kugler
+# Trin 5 - Tilføj kugler
 
 * Ændr Update funktionen så den kommer til at se ud som herunder.
   Linjerne der begynder med // er kommentarer. De er der for at forklare hvad koden gør og skal bruges til. Det er god kode-stil at have *gode* kommentarer i sin kode, men de er ikke nødvendige for at koden virker.
@@ -155,7 +158,7 @@ I min version ser det sådan her ud:
 https://user-images.githubusercontent.com/8584446/227655876-0d53a7d5-3e4b-42fd-929c-b741cb51d0fe.mp4
 
 
-# Fart på
+# Trin 6 - Fart på
 
 Vores nye kugler er måske lidt sløve i det. Lad os give dem et "skub".
 * Opdatér din Update funktion som vist her. Der hvor der står ... skal du lade den eksisterende kode være uændret, og du skal altså *ikke* skrive ...:
