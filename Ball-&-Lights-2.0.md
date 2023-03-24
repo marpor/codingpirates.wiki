@@ -54,12 +54,22 @@ public class Main : MonoBehaviour
 ```
 Altså før Start(), og efter den første krøllede parantes { så det kommer til at se ud som dette:
 
+* Gem dine ændringer. Tryk Ctrl+S (Cmd+S på Mac) for at gemme.
+* Gå tilbage tilbage i Unity (Alt+Tab)
+
+* Vælg **Main Camera** igen i Hierarchy.
+* I Inspector, under **Main (Script)** skulle du nu gerne have et nyt felt **Ball Prefab** som svarer til den linje med ```ballPrefab``` vi lige tilføjede i scriptet. 
+
+![Ball Prefab](https://user-images.githubusercontent.com/8584446/227615419-dd3305ff-72ef-4f79-8e9a-3f9b1cdd6faf.png)
+
+
 Vi vil gerne have vores kode til at reagere når vi klikker på skærmen, det kan vi gøre ved at indsætte følgen
 
 
 # Genbrug: Sphere "Prefab"
 
 Når man i Unity har brug for at oprette spil objekter fra et script, bruger man oftest det der kaldes en "Prefab".
+
 Det kommer af det engelske ord pre-fabricated, eller 
 
 Når vi nu skal have mange bolde igang, får vi brug for at gemme 
