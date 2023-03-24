@@ -2,10 +2,8 @@ I denne vejledning vil i komme til at lave en lille 3D scene, med bolde der fald
 
 For hvert trin i vejledningen, er de enkelte ting man skal gøre markeret tydeligt som dette:
 
-* Giv projektet her en stjerne.  
-Hvis du er logget ind på GitHub har du en knap øverst til højre der ser sådan her ud:  
-![GitHub Star](https://user-images.githubusercontent.com/8584446/225725215-6daa0183-c1aa-44e9-8ed0-7e62f2ab55c3.png)  
-Tryk på den 😉 
+* Gør dit
+* Gør dat
 
 Øvrig tekst forklarer nærmere hvad det er vi gør, og de forskellige skærm billeder er tænkt som en hjælp til at følge med.
 
