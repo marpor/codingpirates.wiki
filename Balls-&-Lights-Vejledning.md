@@ -14,7 +14,7 @@ Lad os nu komme igang!
 * Installer Unity seneste version. *Hvis altså ikke du allerede har det.*
   * Gå til [unity.com/download](https://unity.com/download) og følg vejledningen der.
 
-I denne Tutorial bruger jeg version 2022.2.11f1. Der kan være forskelle hvis du bruger en anden version.
+I denne Tutorial bruger jeg version 2022.2. Der kan være forskelle hvis du bruger en anden version.
 
 # Lav et nyt Unity projekt
 
