@@ -1,6 +1,6 @@
-Denne vejledning bygger videre på "[[Lys og Kugler 1]]".
+Denne vejledning bygger videre på [[Lys og Kugler 1]], som du derfor skal have lavet først.
 
-I denne vejledning laver gør vi vores scene interaktiv, så man selv kan tilføje flere kugler når man klikker med musen, og det begynder at føles lidt som et spil.
+Vi gør vi vores scene interaktiv, så man selv kan tilføje flere kugler når man klikker med musen, og det begynder at føles lidt som et spil.
 
 # Installer Visual Studio
 
