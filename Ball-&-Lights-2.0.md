@@ -31,8 +31,8 @@ Hvilket objekt man tilføjer scripts til afhænger lidt af hvad det er man vil l
 
 * Tryk *Create and Edit* for at oprette det nye script
 * Dobbelt-klik på *Main* ud for Script for at åbne scriptet i Visual Studio.  
- 
-![image](https://user-images.githubusercontent.com/8584446/227582644-12a38c50-e8bf-4530-8afd-844620bce3e5.png)
+
+![Script Main](https://user-images.githubusercontent.com/8584446/227619530-ab61ab5f-8db2-4659-8ca8-f24e2f02ec09.png)
 
 Visual Studio skulle gerne starte, og se ud i stil med dette:  
 ![Visual Studio 2022 Community Edition, Main.cs](https://user-images.githubusercontent.com/8584446/227584247-7cc344af-6134-415e-8bcf-3321f094463a.png)  
@@ -40,38 +40,154 @@ Visual Studio skulle gerne starte, og se ud i stil med dette:
 
 Koden er forudfyldt med to *funktioner*: **Start** og **Update**. Teksten markeret med grøn er kommentarer, der forklarer hvad de to funktioner bruges til.
 
-I første omgang har vi dog brug for at få fortalt koden hvilket objekt vi gerne vil lave når man klikker på skærmen. Nemlig vores kugle / sphere.
+# Tilføj en public variabel
+I første omgang har vi brug for at få fortalt koden hvilket spil objekt vi gerne vil "skyde" med.
+Det kan vi gøre ved at tilføje en **public** variabel. Alle variable markeret med public bliver synlige og kan tilpasses fra Unity editoren.
 
-* Tilføj derfor koden til venstre for **TILFØJ DENNE**, så det står på samme måde som i udsnittet her.  
+* Tilføj en **public** variabel af typen **Rigidbody** med navnet **ballPrefab**, så det står på samme måde som i udsnittet her:  
 ```csharp
 public class Main : MonoBehaviour
 {
-    public Rigidbody ballPrefab;     // TILFØJ DENNE
+    public Rigidbody ballPrefab;     // <- TILFØJ DENNE LINIE
 
     // Start is called before the first frame update
     void Start()
-    {
 ```
-Altså før Start(), og efter den første krøllede parantes { så det kommer til at se ud som dette:
 
 * Gem dine ændringer. Tryk Ctrl+S (Cmd+S på Mac) for at gemme.
 * Gå tilbage tilbage i Unity (Alt+Tab)
 
+## Tildel objekt til variabel
 * Vælg **Main Camera** igen i Hierarchy.
-* I Inspector, under **Main (Script)** skulle du nu gerne have et nyt felt **Ball Prefab** som svarer til den linje med ```ballPrefab``` vi lige tilføjede i scriptet. 
+* I Inspector, under **Main (Script)** skulle du nu gerne have et nyt felt **Ball Prefab** som svarer til den linje med ```ballPrefab``` vi lige tilføjede i scriptet.  
 
-![Ball Prefab](https://user-images.githubusercontent.com/8584446/227615419-dd3305ff-72ef-4f79-8e9a-3f9b1cdd6faf.png)
+  ![Ball Prefab](https://user-images.githubusercontent.com/8584446/227615419-dd3305ff-72ef-4f79-8e9a-3f9b1cdd6faf.png)
+  
+* Tryk på den lille cirkel med prik i midten, længst til højre for **Ball Prefab**  
+  ![Pasted image 20230324220810](https://user-images.githubusercontent.com/8584446/227656099-a808d95f-8bde-4461-aae5-bcaa357cfcf7.png)
+
+* Dobbelt-klik på det første Sphere objekt  
+  ![Pasted image 20230324220850](https://user-images.githubusercontent.com/8584446/227656071-b75572da-faee-4105-a4ba-54848a75fe16.png)
+
+Det skulle gerne se sådan her ud nu:  
+  ![Pasted image 20230324220939](https://user-images.githubusercontent.com/8584446/227656062-a9a9dce6-3e21-4cb8-8aca-55e7a6c92981.png)
+
+## Reager på klik
+Vi vil gerne have vores kode til at gøre noget når vi klikker på skærmen.
+
+* Indsæt kode der tjekker [Input.GetMouseButtonUp](https://docs.unity3d.com/ScriptReference/Input.GetMouseButtonUp.html) i Update metoden, så den kommer til at se sådan her ud:  
+```csharp
+    void Update()
+    {
+        if (Input.GetMouseButtonUp(0))
+        {
+           Debug.Log("Venstre knap klikket her: " + Input.mousePosition);
+        }
+    }
+```
+Bemærk at jeg har lavet et link til Unity's dokumentation for GetMouseButtonUp herover. Der kan du læse lidt mere om denne, hvis du har lyst.
+
+Det der sker her er dog at vi tjekker med ```if (...)```  om noget er sandt.
+
+Her tjekker vi med ```Input.GetMouseButtonUp``` om *venstre* musetast netop er blevet sluppet.
+
+Når det bliver sker, bliver koden i mellem den krøllede start { og slut } parantes udført.
+
+I første omgang vælger vi blot at skrive ud til "debug loggen" at der er blevet trykket på venstre musetast.
+* Tryk **Ctrl+S** for at gemme dine ændringer i Visual Studio
+* Tryk **Alt+Tab** for at komme tilbage til Unity
+* Tryk på **Play** knappen (eller Ctrl+P) for at starte dit "spil"
+* Klik et sted på dit spil, og bemærk at der helt nede til venstre i Unity vinduet står den besked vi netop har lavet i koden:  
+![Pasted image 20230324223335](https://user-images.githubusercontent.com/8584446/227656001-5b5dca91-4d42-4e3d-8fa0-a704a06761cf.png)
+
+Du kan se alle beskeder, samt flere detaljer hvis du går ind under **Console** som vist her.isual Studio
+
+* Bemærk  hvordan tallene skifter afhængigt af hvor i spil området du trykker.
+  
+*(0,0,0) er nederst til venstre, og de to første tal - x og y - bliver større når man går henholdsvis til højre og opad.*
+
+Disse tal er helt anderledes end de tal vi brugte for **Position** da vi placerede vores objekter til at starte med. Så vi får brug for en måde at omregne på. Hvis man søger på nettet efter noget i stil med "**unity screen to world position**" finder man frem til at der er en funktion der hedder hedder ScreenToWorldPoint. Den skal vi bruge om lidt...
+
+# Tilføj kugler
+
+* Ændr Update funktionen så den kommer til at se ud som herunder.
+  Linjerne der begynder med // er kommentarer. De er der for at forklare hvad koden gør og skal bruges til. Det er god kode-stil at have *gode* kommentarer i sin kode, men de er ikke nødvendige for at koden virker.
+
+```csharp
+void Update()
+{
+    if (Input.GetMouseButtonUp(0))
+    {
+        // Start med positionen for der hvor musen er netop nu
+        Vector3 position = Input.mousePosition;
+
+        // Vi ændrer z-værdien (fra 0.0), da vores nye bolde ellers starter
+        // "inden i" kameraet, og det ser lidt mærkeligt ud. 
+        // (f'et er nødvendigt for at lave tallet til et såkaldt "float")
+        position.z = 3.0f;
+
+        // Brug funktionen ScreenToWorldPoint fra det nuværende hovedkamera
+        // for at omsætte fra skærm koordinater til "verdens" koordinater.
+        position = Camera.main.ScreenToWorldPoint(position);
+        
+        // Tilføj en ny kugle på den beregnede position.
+        // Quaternion.identity bestemmer hvordan den er roteret i rummet.
+        // For en kugle gør det naturligvis ingen forskel.
+        Instantiate(ballPrefab, position, Quaternion.identity);
+    }
+}
+```
+
+Du kan læse mere om de Unity ting vi bruger her:
+    [Input.mousePosition](https://docs.unity3d.com/ScriptReference/Input-mousePosition.html) 
+    [Camera.ScreenToWorldPoint](https://docs.unity3d.com/ScriptReference/Camera.ScreenToWorldPoint.html)
+    [Object.Instantiate](https://docs.unity3d.com/ScriptReference/Object.Instantiate.html)
+
+* Kør dit spil igen
+* Klik på skærmen og bemærk hvordan nye kugler dukker op ud for der hvor du klikker.
+* Hvis kuglerne forsvinder med det samme:
+    * Prøv at ændre lidt på hvordan dine **Plane** objekter vender. Prøv at vend dem så de hælder lidt *væk* fra kameraet. Så skulle kuglerne gerne rulle "ind" i skærmen.
+* Hvis du slet ikke kan se kuglerne:
+    * Prøve at øge tallet vi lægger til z i koden. Det kommer lidt an på hvordan din scene er bygget op. Prøv dig frem indtil det ser godt ud.
+
+I min version ser det sådan her ud:  
+https://user-images.githubusercontent.com/8584446/227655876-0d53a7d5-3e4b-42fd-929c-b741cb51d0fe.mp4
 
 
-Vi vil gerne have vores kode til at reagere når vi klikker på skærmen, det kan vi gøre ved at indsætte følgen
+# Fart på
 
+Vores nye kugler er måske lidt sløve i det. Lad os give dem et "skub".
+* Opdatér din Update funktion som vist her. Der hvor der står ... skal du lade den eksisterende kode være uændret, og du skal altså *ikke* skrive ...:
 
-# Genbrug: Sphere "Prefab"
+```csharp
+void Update()
+{
+    if (Input.GetMouseButtonUp(0))
+    {
+        ...
 
-Når man i Unity har brug for at oprette spil objekter fra et script, bruger man oftest det der kaldes en "Prefab".
+        // Tilføj en ny kugle på den beregnede position.
+        // Quaternion.identity bestemmer hvordan den er roteret i rummet.
+        // For en kugle gør det naturligvis ingen forskel.
+        // Denne gang holder vi fat i den nye kugle i en ny variabel "body",
+        // så vi kan gøre noget mere med den.
+        Rigidbody body = Instantiate(ballPrefab, position, Quaternion.identity);
 
-Det kommer af det engelske ord pre-fabricated, eller 
+        // Sæt en fart fremad på kuglen.
+        // Tallet 15.0 passer til min scene, men du kan prøve dig frem hvad du 
+        // synes der ser godt ud i dit spil!
+        body.velocity = Vector3.forward * 15.0f;
+    }
+}
+```
 
-Når vi nu skal have mange bolde igang, får vi brug for at gemme 
+Der er flere ting vi kan prøve at ændre. Prøv fx at øge "mass" (dvs. hvor tung kuglen du skyder med er):
+* Sæt body.mass til 10.0  
+```csharp
+body.mass = 10.0f;
+```
 
-* Gem 
+I mit eksempel ser det sådan her ud:  
+https://user-images.githubusercontent.com/8584446/227655847-624fb054-2317-4d00-b8b3-4291b4958bae.mp4
+
+Jeg glæder mig til at se hvordan jeres er kommet til at se ud!
