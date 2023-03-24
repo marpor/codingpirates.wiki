@@ -1,4 +1,4 @@
-I denne vejledning vil i komme til at lave en lille 3D scene, med bolde der falder ned og overholder fysikkens regler.
+I denne vejledning vil i komme til at lave en lille 3D scene, med kugler der falder ned og overholder fysikkens regler.
 
 I vejledningen er de enkelte ting man skal gøre, opstillet som disse:
 
@@ -81,7 +81,7 @@ Du skulle gerne det samme som i preview for Main Camera, blot større!
 
 # Trin 2 - Bevægelse
 
-Vores scene er lidt kedelig når der ikke sker noget, så lad os prøve at få bolden til at falde ned.
+Vores scene er lidt kedelig når der ikke sker noget, så lad os prøve at få kuglen til at falde ned.
 
 * Vælg din Sphere under Hierarchy
 
@@ -143,7 +143,7 @@ Prøv at afspille scenen nu. Det skulle gerne være **helt sort** nat nu.
 # Trin 5 - Nyt lys
 
 * Under Hierarchy, Plus knappen, Light, vælg *Spot Light*
-* Brug de farvede pile til at placere dit nye Spot light så det oplyser stedet hvor dine "bolde" falder ned.
+* Brug de farvede pile til at placere dit nye Spot light så det oplyser stedet hvor kuglerne falder ned.
 * Skift til at rotere, og træk i de farvede buer for at dreje lyset. Det ser som regel bedst ud hvis lyset kommer lidt fra siden, og bag kameraet. Men prøv dig frem til noget du synes ser fedt ud!  
 ![Rotate Light](https://user-images.githubusercontent.com/8584446/226478172-264df3c4-047a-45ac-bfda-9e9daad32845.png)
 
@@ -176,7 +176,7 @@ Det burde se ud i stil med dette:
 
 Bemærk at der hvor alle tre lys rammer, er der normalt hvidt lys.
 
-Når du afspiller scenen får man nogle fede farvede skygger, og boldene skifter farve når de bevæger sig gennem de forskellige lyskilder.
+Når du afspiller scenen får man nogle fede farvede skygger, og kuglerne skifter farve når de bevæger sig gennem de forskellige lyskilder.
 
 Min version kom til at se sådan her ud, men jeg glæder mig til at se jeres!
 
