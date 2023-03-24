@@ -184,3 +184,4 @@ https://user-images.githubusercontent.com/8584446/226482097-979f755e-363b-42c1-8
 
 Prøv gerne at tilføje flere planes, kugler og andre former!
 
+I næste vejledning [[Lys og Kugler 2]] bygger vi videre på det vi har lavet her, og tilføjer kode så det begynder at føles lidt som et spil.
