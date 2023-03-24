@@ -1,17 +1,17 @@
 I denne vejledning vil i komme til at lave en lille 3D scene, med bolde der falder ned og overholder fysikkens regler.
 
-For hvert trin i vejledningen, er de enkelte ting man skal gøre markeret tydeligt som dette:
+I vejledningen er de enkelte ting man skal gøre, opstillet som disse:
 
 * Gør dit
 * Gør dat
 
-Øvrig tekst forklarer nærmere hvad det er vi gør, og de forskellige skærm billeder er tænkt som en hjælp til at følge med.
+Øvrig tekst forklarer nærmere hvad det er vi gør, og skærm billeder er tænkt som en hjælp til at følge med.
 
 Lad os nu komme igang!
 
 # Start Unity
 
-* Installer Unity seneste version. Hvis altså ikke du allerede har det.
+* Installer Unity seneste version. **Hvis altså ikke du allerede har det.*
   * Gå til [unity.com/download](https://unity.com/download) og følg vejledningen der.
 
 I denne Tutorial bruger jeg version 2022.2.11f1. Der kan være forskelle hvis du bruger en anden version.
