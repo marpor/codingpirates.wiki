@@ -1,4 +1,4 @@
-Denne vejledning bygger videre på "Balls & Lights Vejledning".
+Denne vejledning bygger videre på "[[Lys og Kugler 1]]".
 
 I denne vejledning laver gør vi vores scene interaktiv, så man selv kan tilføje flere kugler når man klikker med musen, og det begynder at føles lidt som et spil.
 
