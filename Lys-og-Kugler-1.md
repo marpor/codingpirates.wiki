@@ -57,7 +57,7 @@ ikonet under Hierarchy.
 Din nye sphere kan nu ses både i *Hierarchy*, visuelt under *Scene*, og du kan se dens forskellige indstillinger under *Inspector* i højre side af Unity  
 ![Editor](https://user-images.githubusercontent.com/8584446/226473780-7619475d-90e6-424a-be73-68f7931a3ae6.png)
 
-* Under Transform, sørg for at Position X,Y,Z står til ca. 0,2,0 som her:  
+* Under Transform, sørg for at Position X, Y og Z står til ca. 0, 2 og 0 som her:  
 ![Transform Position](https://user-images.githubusercontent.com/8584446/226210975-9ac87a33-03ea-45ab-a696-482ea2560131.png)
 
 Du kan enten taste tallene ind, eller du kan hive i de farvede pile der vises:  
