@@ -66,7 +66,7 @@ Du kan enten taste tallene ind, eller du kan hive i de farvede pile der vises:
 TIP: Hvis du holder Ctrl nede mens du trækker i pilene, vil de "snappe" til "pæne" tal.
 
 * Tilføj et Plane, som du før tilføjede en Sphere (dvs. tryk plus under Hierarchy, vælg 3D Object, Plane.)
-* Sæt Position X,Y,Z til 0,-2,0
+* Sæt Position X, Y og Z til 0, -2 og 0
 * Klik på "Main Camera" i Hierarchy. Du får herved et preview der gerne skulle se ud som dette:  
 ![Main Camera Preview](https://user-images.githubusercontent.com/8584446/226211310-45fd14e4-0540-445b-b68c-b6662c907739.png)
 
