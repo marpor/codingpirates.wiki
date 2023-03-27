@@ -121,20 +121,19 @@ void Update()
 {
     if (Input.GetMouseButtonUp(0))
     {
-        // Start med positionen for der hvor musen er netop nu
-        Vector3 position = Input.mousePosition;
+        // Vi bruger funktionen ScreenPointToRay på det nuværende hovedkamera
+        // for at få en ray (stråle) i "verdens" koordinater ud fra musens
+        // skærm koordinater.
+        Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
 
-        // Vi ændrer z-værdien (fra 0.0), da vores nye bolde ellers starter
-        // "inden i" kameraet, og det ser lidt mærkeligt ud. 
-        // (f'et er nødvendigt for at lave tallet til et såkaldt "float")
-        position.z = 3.0f;
+        // Med vektor-regning flyttes position lidt væk fra kameraet, så 
+        // vores nye kugle ikke starter for tæt på.
+        // Prøv evt. at ændre tallet og se hvad der sker.
+        // f'et er nødvendigt for at lave tallet til et såkaldt "float".
+        Vector3 position = ray.origin + ray.direction * 2.0f;
 
-        // Brug funktionen ScreenToWorldPoint fra det nuværende hovedkamera
-        // for at omsætte fra skærm koordinater til "verdens" koordinater.
-        position = Camera.main.ScreenToWorldPoint(position);
-        
-        // Tilføj en ny kugle på den beregnede position.
-        // Quaternion.identity bestemmer hvordan den er roteret i rummet.
+        // Tilføj en ny kugle på den beregnede position. Quaternion.identity
+        // bestemmer hvordan den er roteret i rummet.
         // For en kugle gør det naturligvis ingen forskel.
         Instantiate(ballPrefab, position, Quaternion.identity);
     }
@@ -142,9 +141,9 @@ void Update()
 ```
 
 Du kan læse mere om de Unity ting vi bruger her:
-    [Input.mousePosition](https://docs.unity3d.com/ScriptReference/Input-mousePosition.html) 
-    [Camera.ScreenToWorldPoint](https://docs.unity3d.com/ScriptReference/Camera.ScreenToWorldPoint.html)
-    [Object.Instantiate](https://docs.unity3d.com/ScriptReference/Object.Instantiate.html)
+- [Input.mousePosition](https://docs.unity3d.com/ScriptReference/Input-mousePosition.html)
+- [Camera.ScreenPointToRay](https://docs.unity3d.com/ScriptReference/Camera.ScreenPointToRay.html)
+- [Object.Instantiate](https://docs.unity3d.com/ScriptReference/Object.Instantiate.html)
 
 * Kør dit spil igen
 * Klik på skærmen og bemærk hvordan nye kugler dukker op ud for der hvor du klikker.
