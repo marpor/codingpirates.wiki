@@ -141,9 +141,10 @@ void Update()
 ```
 
 Du kan læse mere om de Unity ting vi bruger her:
-- [Input.mousePosition](https://docs.unity3d.com/ScriptReference/Input-mousePosition.html)
-- [Camera.ScreenPointToRay](https://docs.unity3d.com/ScriptReference/Camera.ScreenPointToRay.html)
-- [Object.Instantiate](https://docs.unity3d.com/ScriptReference/Object.Instantiate.html)
+
+  [Input.mousePosition](https://docs.unity3d.com/ScriptReference/Input-mousePosition.html)  
+  [Camera.ScreenPointToRay](https://docs.unity3d.com/ScriptReference/Camera.ScreenPointToRay.html)  
+  [Object.Instantiate](https://docs.unity3d.com/ScriptReference/Object.Instantiate.html)
 
 * Kør dit spil igen
 * Klik på skærmen og bemærk hvordan nye kugler dukker op ud for der hvor du klikker.
@@ -176,10 +177,10 @@ void Update()
         // så vi kan gøre noget mere med den.
         Rigidbody body = Instantiate(ballPrefab, position, Quaternion.identity);
 
-        // Sæt en fart fremad på kuglen.
+        // Sæt en fart i retning af strålen fra kameraet.
         // Tallet 15.0 passer til min scene, men du kan prøve dig frem hvad du 
         // synes der ser godt ud i dit spil!
-        body.velocity = Vector3.forward * 15.0f;
+        body.velocity = ray.direction * 15.0f;
     }
 }
 ```
