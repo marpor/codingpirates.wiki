@@ -181,7 +181,7 @@ https://user-images.githubusercontent.com/8584446/227655876-0d53a7d5-3e4b-42fd-9
 Vores nye kugler er måske lidt sløve i det. Lad os give dem et "skub".
 * Opdatér din Update funktion som vist her. Der hvor der står ... skal du lade den eksisterende kode være uændret, og du skal altså *ikke* skrive ...:
 
-```csharp
+```
 void Update()
 {
     if (Input.GetMouseButtonUp(0))
@@ -191,6 +191,8 @@ void Update()
         // Tilføj en ny kugle på den beregnede position.
         // Quaternion.identity bestemmer hvordan den er roteret i rummet.
         // For en kugle gør det naturligvis ingen forskel.
+```
+```csharp
         // Denne gang holder vi fat i den nye kugle i en ny variabel "body",
         // så vi kan gøre noget mere med den.
         Rigidbody body = Instantiate(ballPrefab, position, Quaternion.identity);
@@ -199,6 +201,8 @@ void Update()
         // Tallet 15.0 passer til min scene, men du kan prøve dig frem hvad du 
         // synes der ser godt ud i dit spil!
         body.velocity = ray.direction * 15.0f;
+```
+```
     }
 }
 ```
