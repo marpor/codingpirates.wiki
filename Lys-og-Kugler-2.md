@@ -168,49 +168,44 @@ Du kan læse mere om de Unity ting vi bruger her:
 * Klik på skærmen og bemærk hvordan nye kugler dukker op ud for der hvor du klikker.
 * Hvis kuglerne forsvinder med det samme:
     * Prøv at ændre lidt på hvordan dine **Plane** objekter vender. Prøv at vend dem så de hælder lidt *væk* fra kameraet. Så skulle kuglerne gerne rulle "ind" i skærmen.
-* Hvis du slet ikke kan se kuglerne:
-    * Prøve at øge tallet vi lægger til z i koden. Det kommer lidt an på hvordan din scene er bygget op. Prøv dig frem indtil det ser godt ud.
+* Hvis du slet ikke kan se kuglerne, eller hvis de ikke rammer dit plane:
+    * Prøve at gøre tallet `2.0f` større, så kuglerne starter længere fra kameraet.
 
 I min version ser det sådan her ud:
 
 https://user-images.githubusercontent.com/8584446/227655876-0d53a7d5-3e4b-42fd-929c-b741cb51d0fe.mp4
 
-
 # Trin 6 - Fart på
 
 Vores nye kugler er måske lidt sløve i det. Lad os give dem et "skub".
-* Opdatér din Update funktion som vist her. Der hvor der står ... skal du lade den eksisterende kode være uændret, og du skal altså *ikke* skrive ...:
+* Opdatér din Update funktion som vist her. Det er igen den miderste, farvede, del du skal koncentrere dig om.
+* Bemærk at vi **ændrer** linien med Instantiate lidt. Denne gang holder vi fat i den nye kugle i en ny variabel "body", så vi kan gøre noget mere med den.
+
 
 ```
-void Update()
-{
-    if (Input.GetMouseButtonUp(0))
-    {
-        ...
+            Vector3 position = ray.origin + ray.direction * 2.0f;
 
-        // Tilføj en ny kugle på den beregnede position.
-        // Quaternion.identity bestemmer hvordan den er roteret i rummet.
-        // For en kugle gør det naturligvis ingen forskel.
+            // Tilføj en ny kugle på den beregnede position. Quaternion.identity
+            // bestemmer hvordan den er roteret i rummet.
+            // For en kugle gør det naturligvis ingen forskel.
 ```
 ```csharp
-        // Denne gang holder vi fat i den nye kugle i en ny variabel "body",
-        // så vi kan gøre noget mere med den.
-        Rigidbody body = Instantiate(ballPrefab, position, Quaternion.identity);
+            Rigidbody body = Instantiate(ballPrefab, position, Quaternion.identity);
 
-        // Sæt en fart i retning af strålen fra kameraet.
-        // Tallet 15.0 passer til min scene, men du kan prøve dig frem hvad du 
-        // synes der ser godt ud i dit spil!
-        body.velocity = ray.direction * 15.0f;
+            // Sæt en fart i retning af strålen fra kameraet.
+            // Tallet 15.0 passer til min scene, men du kan prøve dig frem hvad du 
+            // synes der ser godt ud i dit spil!
+            body.velocity = ray.direction * 15.0f;
 ```
 ```
+        }
     }
-}
 ```
 
 Der er flere ting vi kan prøve at ændre. Prøv fx at øge "mass" (dvs. hvor tung kuglen du skyder med er):
 * Sæt body.mass til 10.0  
 ```csharp
-body.mass = 10.0f;
+            body.mass = 10.0f;
 ```
 
 I mit eksempel ser det sådan her ud:
