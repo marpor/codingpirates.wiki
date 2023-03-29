@@ -45,14 +45,20 @@ Koden er forudfyldt med to *funktioner*: **Start** og **Update**. Teksten marker
 I første omgang har vi brug for at få fortalt koden hvilket spil objekt vi gerne vil "skyde" med.
 Det kan vi gøre ved at tilføje en **public** variabel. Alle variable markeret med public bliver synlige og kan tilpasses fra Unity editoren.
 
-* Tilføj en **public** variabel af typen **Rigidbody** med navnet **ballPrefab**, så det står på samme måde som i udsnittet her:  
-```csharp
+* Tilføj den farvede linie herunder, så det står mellem det kode der allerede findes, og som er markeret **uden** farve her:  
+```
 public class Main : MonoBehaviour
 {
-    public Rigidbody ballPrefab;     // <- TILFØJ DENNE LINIE
-
+```  
+```csharp
+    public Rigidbody ballPrefab;
+```  
+```
     // Start is called before the first frame update
     void Start()
+    {
+    
+    }
 ```
 
 * Gem dine ændringer. Tryk Ctrl+S (Cmd+S på Mac) for at gemme.
@@ -78,17 +84,25 @@ Det skulle gerne se sådan her ud nu:
 
 Vi vil gerne have vores kode til at gøre noget når vi klikker på skærmen.
 
-* Indsæt kode der tjekker [Input.GetMouseButtonUp](https://docs.unity3d.com/ScriptReference/Input.GetMouseButtonUp.html) i Update metoden, så den kommer til at se sådan her ud:  
-```csharp
+* Indsæt kode der tjekker Input.GetMouseButtonUp i Update metoden. Lige som før, så er det nye kode markeret med farve:  
+```
     void Update()
     {
+```  
+```csharp
         if (Input.GetMouseButtonUp(0))
         {
            Debug.Log("Venstre knap klikket her: " + Input.mousePosition);
         }
+```
+```
     }
 ```
-Bemærk at jeg har lavet et link til Unity's dokumentation for GetMouseButtonUp herover. Der kan du læse lidt mere om denne, hvis du har lyst.
+
+Du kan læse mere om de Unity ting vi bruger her, hvis du har lyst:
+
+  [Input.mousePosition](https://docs.unity3d.com/ScriptReference/Input-mousePosition.html)  
+  [Input.GetMouseButtonUp](https://docs.unity3d.com/ScriptReference/Input.GetMouseButtonUp.html)
 
 Det der sker her er dog at vi tjekker med ```if (...)```  om noget er sandt.
 
@@ -116,11 +130,13 @@ Disse tal er helt anderledes end de tal vi brugte for **Position** da vi placere
 * Ændr Update funktionen så den kommer til at se ud som herunder.
   Linjerne der begynder med // er kommentarer. De er der for at forklare hvad koden gør og skal bruges til. Det er god kode-stil at have *gode* kommentarer i sin kode, men de er ikke nødvendige for at koden virker.
 
-```csharp
+```
 void Update()
 {
     if (Input.GetMouseButtonUp(0))
     {
+```
+```csharp
         // Vi bruger funktionen ScreenPointToRay på det nuværende hovedkamera
         // for at få en ray (stråle) i "verdens" koordinater ud fra musens
         // skærm koordinater.
@@ -136,6 +152,8 @@ void Update()
         // bestemmer hvordan den er roteret i rummet.
         // For en kugle gør det naturligvis ingen forskel.
         Instantiate(ballPrefab, position, Quaternion.identity);
+```
+```
     }
 }
 ```
