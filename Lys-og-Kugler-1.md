@@ -136,6 +136,7 @@ Lad os slå begge dele fra, så vi "slukker lyset" helt.
 
 * Klik på *Main Camera* under Hierarchy
 * I Inspector, Camera, *Clear Flags* vælg *Solid Color*  
+* Sæt *Background Color* til helt sort
 ![Camera](https://user-images.githubusercontent.com/8584446/226477367-5dac2e67-4bfd-4578-b96d-4ba9a25d4164.png)
 
 Prøv at afspille scenen nu. Det skulle gerne være **helt sort** nat nu.
