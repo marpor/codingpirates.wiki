@@ -107,6 +107,8 @@ Ok, det er stadig lidt kedeligt. Lad os tilføje nogle flere spheres.
 
 https://user-images.githubusercontent.com/8584446/226475012-ae9b44a4-eb5c-4f77-92af-6dd085331af5.mp4
 
+_Bemærk at duplikering af objekter på denne måde ikke er den bedste måde at lave mange ens objekter på. Her vil man i stedet normalt bruge **Prefabs**, men det vender vi tilbage til i en senere vejledning._
+
 # Trin 4 - Sluk lyset!
 
 Lad os prøve at gøre lyset i scenen lidt mere spændende. Som standard starter projektet med en enkelt "Directional Light" lyskilde. Den svarer lidt til hvordan lyset kommer fra solen, og belyser hele scenen jævnt fra en bestemt retning. Derudover er der lidt baggrundslys fra det Environment der er også er sat som standard.
