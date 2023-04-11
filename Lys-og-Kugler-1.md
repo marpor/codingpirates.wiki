@@ -54,7 +54,7 @@ ikonet under Hierarchy.
 
 * Vælg 3D Object, Sphere.
 
-Din nye sphere kan nu ses både i *Hierarchy*, visuelt under *Scene*, og du kan se dens forskellige indstillinger under *Inspector* i højre side af Unity  
+Din nye Sphere kan nu ses både i *Hierarchy*, visuelt under *Scene*, og du kan se dens forskellige indstillinger under *Inspector* i højre side af Unity  
 ![Editor](https://user-images.githubusercontent.com/8584446/226473780-7619475d-90e6-424a-be73-68f7931a3ae6.png)
 
 * Under Transform, sørg for at Position X, Y og Z står til ca. 0, 2 og 0 som her:  
@@ -98,12 +98,12 @@ Vores scene er lidt kedelig når der ikke sker noget, så lad os prøve at få k
 
 # Trin 3 - Mere gang i den
 
-Ok, det er stadig lidt kedeligt. Lad os tilføje nogle flere spheres.
+Ok, det er stadig lidt kedeligt. Lad os tilføje nogle flere Spheres.
 
 * Vælg din Sphere under Hierarchy
 * Tryk Ctrl+D for at duplikere (eller højreklik, og vælg Duplicate)
-* Flyt den nye sphere lidt, så den ikke ligger præcis oven i den anden.
-* Dupliker og flyt en eller flere yderligere spheres, og prøv at placere dem så det giver en fed effekt når du afspiller.
+* Flyt den nye Sphere lidt, så den ikke ligger præcis oven i den anden.
+* Dupliker og flyt en eller flere yderligere Spheres, og prøv at placere dem så det giver en fed effekt når du afspiller.
 
 https://user-images.githubusercontent.com/8584446/226475012-ae9b44a4-eb5c-4f77-92af-6dd085331af5.mp4
 
