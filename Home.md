@@ -8,6 +8,7 @@ Indtil videre drejer det sig om lidt tutorials:
 * [[Lys og Kugler 1]]
 * [[Lys og Kugler 2]]
 * [Michaels Tutorials](https://github.com/mhfalken/unity)
+* [The Unity Tutorial for Complete Beginners](https://www.youtube.com/watch?v=XtQMytORBmM) (YouTube)
 
 # Godot 4 Tutorials
 
