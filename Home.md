@@ -9,9 +9,11 @@ Indtil videre drejer det sig om lidt tutorials:
 * [[Lys og Kugler 2]]
 * [Michaels Tutorials](https://github.com/mhfalken/unity)
 
-# Godot Tutorials
+# Godot 4 Tutorials
 
+* [Your First 2D Game](https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html)
+* [Your First 3D Game](https://docs.godotengine.org/en/stable/getting_started/first_3d_game/index.html)
 * [Godot's Hidden Level/Map Editor](https://www.youtube.com/watch?v=BUjCtwLO0S8) (YouTube. Godot 3, men burde være OK til 4 også)
-* [2D Space Shooter](https://kidscancode.org/godot_recipes/4.x/games/first_2d/index.html) (Godot 4)
+* [2D Space Shooter](https://kidscancode.org/godot_recipes/4.x/games/first_2d/index.html)
 
 Mvh. Mark
