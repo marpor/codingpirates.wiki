@@ -69,6 +69,24 @@ Det skulle gerne se sådan her ud:
 
 ![Add Child Node](https://github.com/marpor/codingpirates/assets/8584446/cfc8f25b-71ec-4f58-aedb-e844b05d79c4)
 
+* Find CSGBox3D ved at søge efter "csgbox" - eller find den i listen under Node3D
+
+![CSGBox](https://github.com/marpor/codingpirates/assets/8584446/b167bc94-8019-4740-98e0-0a93e14f82e2)
+
+*CSG står for "Constructive Solid Geometry". Det er en form for 3D modellering i stil med hvad du finder i fx Blender eller Fusion 360, men meget simplere og godt til at lave lidt hurtig geometri med direkte i Godot. Hvis du er nysgerrig, kan du læse mere her: [Prototyping levels with CSG](https://docs.godotengine.org/en/stable/tutorials/3d/csg_tools.html)*
+
+* Tryk **Create**
+
+Tillykke, du har nu lavet din første 3D kasse i Godot! 🎉
+
+Du skule gerne kunne se kassen både under **Scene** til venstre, visuelt i midten af skærmen, og dens forskellige egenskaber og indstillinger under **Inspector** i højre side.
+
+![Box in Godot](https://github.com/marpor/codingpirates/assets/8584446/3bb1d48d-15a6-4b46-9323-cee27e6ad7c3)
+
+
+
+
+
 
 
 * Tilføj en Sphere (kugle)
