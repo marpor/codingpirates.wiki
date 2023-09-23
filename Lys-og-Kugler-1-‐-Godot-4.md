@@ -12,9 +12,14 @@ Lad os nu komme igang!
 # Start Godot
 
 * Hent seneste version af Godot 4. *Hvis altså ikke du allerede har det.*
-  * Gå til [godotengine.org/](https://godotengine.org/) og følg vejledningen der.
+  * Gå til [godotengine.org/download/](https://godotengine.org/download/)
+  * Brug den første download knap på siden (vi behøver ikke .NET)
+  <img width="319" alt="image" src="https://github.com/marpor/codingpirates/assets/8584446/ca9310f6-6816-4ae5-949a-ce9558bf9908">
+  * Åben .zip filen med Godot. Den indeholder to filer.
+  * Træk den største fil ud på dit skrivebord, eller et andet sted du kan finde igen.
+    _Godot skal ikke installeres. Når du dobbeltklikker på filen, starter du Godot._
 
-<img width="313" alt="image" src="https://github.com/marpor/codingpirates/assets/8584446/a902ddd4-2ffc-466b-ab4b-1b8dff05d963">
+ og følg vejledningen  der.
 
 I denne Tutorial bruger jeg version 4.1.1. Der kan være forskelle hvis du bruger en anden version.
 
