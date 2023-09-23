@@ -12,47 +12,64 @@ Lad os nu komme igang!
 # Start Godot
 
 * Hent seneste version af Godot 4. *Hvis altså ikke du allerede har det.*
-  * Hvis du har Steam på din computer, kan du installere her: [Steam - Godot Engine](steam://store/404790)
-  * Gå til [godotengine.org/download/](https://godotengine.org/download/)
-  * Brug den første download knap på siden (vi behøver ikke .NET)
-  <img width="319" alt="image" src="https://github.com/marpor/codingpirates/assets/8584446/ca9310f6-6816-4ae5-949a-ce9558bf9908">
-  * Åben .zip filen med Godot. Den indeholder to filer.
-  * Træk den største fil ud på dit skrivebord, eller et andet sted du kan finde igen.
-    _Godot skal ikke installeres. Når du dobbeltklikker på filen, starter du Godot._
 
- og følg vejledningen  der.
+  **ENTEN:**
+
+    * Hvis du har Steam på din computer, kan du installere her: [Steam - Godot Engine](https://store.steampowered.com/app/404790/Godot_Engine/)
+
+  **ELLER:**
+
+    * Gå til [godotengine.org/download/](https://godotengine.org/download/)
+    * Brug den første download knap på siden (vi behøver ikke .NET)
+    * Åben .zip filen med Godot. Den indeholder to filer.
+    * Træk den største fil ud på dit skrivebord, eller et andet sted du kan finde igen.
+    * Dobbelt-klik på filen for at starte Godot.
+      _Godot skal ikke installeres. Dobbelt-klik på samme fil igen næste gang du vil starte Godot_
+
+Hvis det er første gang du starter Godot får du muligvis følgende besked:
+
+![Please Confirm...](https://github.com/marpor/codingpirates/assets/8584446/26c4c4fd-5b3d-4bf4-82d6-fc5e10ac9eca)
+
+* Tryk **Cancel**. Vi vil lave vores eget projekt i næste skridt 😄
 
 I denne Tutorial bruger jeg version 4.1.1. Der kan være forskelle hvis du bruger en anden version.
 
-# Lav et nyt Unity projekt
+# Lav et nyt Godot projekt
 
-* Start Unity Hub  
-![Unity Hub](https://user-images.githubusercontent.com/8584446/225712399-bbe969bd-ce4b-48c9-b0bb-3c3c9cd14056.png)
+* Tryk New Project
 
-* Vælg New Project  
-![New Project](https://user-images.githubusercontent.com/8584446/225712306-9d57cfd5-048a-4e9a-9404-d1dd6ee7d9f1.png)
+![New Project](https://github.com/marpor/codingpirates/assets/8584446/59e375b2-10eb-484e-846b-eb6965e14416)
 
-* _Hvis du har flere versioner af Unity Editoren installeret, så sørg for at vælge den du vil bruge fra listen i toppen:_  
-![Editor Version](https://user-images.githubusercontent.com/8584446/225758059-120c284d-6b2a-4753-b348-b75bc5ddda67.png)
+* I **Create New Project** dialogen
+  * Indtast et passende navn for dit projekt. For eksempel LysOgKugler
+  * Hvis ikke Project Path er et godt sted til dit projekt, så vælg et andet ved at trykke på **Browse** knappen
+  * Tryk **Create Folder**
+  * Under **Renderer** vælg **Forward+**, med mindre du har et ældre grafikkort, så kan du prøve Mobile i stedet.
 
-* Vælg Core og 3D  
-![Core/3D](https://user-images.githubusercontent.com/8584446/225713378-e7d6a6f9-926a-4381-bbb8-0695c05801b2.png)
+![Create New Project](https://github.com/marpor/codingpirates/assets/8584446/525ca02e-eb20-4db3-8da3-c6c173daf2b2)
 
-* Under Project Settings, find på et godt navn til dit projekt, jeg har kaldt mit Balls2022.
-* Under Location kan du trykke på mappe ikonet
-![Folder](https://user-images.githubusercontent.com/8584446/225714200-170649f4-4fd4-49de-93c7-d876cbd6f502.png)
-og vælge et sted på din harddisk du kan finde igen.  
-![Project Settings](https://user-images.githubusercontent.com/8584446/225758416-9dd08ddc-d370-404e-81ab-9502b42a28a2.png)
-
-* Tryk Create Project  
-![Create Project](https://user-images.githubusercontent.com/8584446/225716061-736d2f45-af2c-45d0-9b3f-3d70f9ca04bf.png)
-
-* Vent, mens Unity gør dit projekt klar. Det tager lidt tid...  
-![Busy](https://user-images.githubusercontent.com/8584446/225758872-9ed70651-ada7-4682-b459-cea5c70e81d8.png)
-
-Du skulle nu gerne være i Unity's hoved vindue, og du er klar til at gå igang med Trin 1.
+Et øjeblik senere skulle du gerne være i Godot's hoved vindue, og du er klar til at gå igang med Trin 1.
 
 # Trin 1 - Byg en scene
+
+* Tryk **3D Scene** under Scene, Create Root Node:
+
+![3D Scene](https://github.com/marpor/codingpirates/assets/8584446/3962c307-67f6-4641-87cf-cd70c4251e4c)
+
+* Klik på din nye **Node3D** node for at omdøbe den
+* Kald den fx "Main"
+* Tryk Ctrl+S for at gemme den
+* Tryk Save
+
+Det skulle gerne se sådan her ud:
+
+![Saved](https://github.com/marpor/codingpirates/assets/8584446/deb8589d-7c39-407f-8adc-43a296ee4bbb)
+
+* Tryk på +'et over "Main"
+
+![Add Child Node](https://github.com/marpor/codingpirates/assets/8584446/cfc8f25b-71ec-4f58-aedb-e844b05d79c4)
+
+
 
 * Tilføj en Sphere (kugle)
 * Tryk på 
