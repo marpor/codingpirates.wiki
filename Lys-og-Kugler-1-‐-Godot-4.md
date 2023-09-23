@@ -12,6 +12,7 @@ Lad os nu komme igang!
 # Start Godot
 
 * Hent seneste version af Godot 4. *Hvis altså ikke du allerede har det.*
+  * Hvis du har Steam på din computer, kan du installere her: [Steam - Godot Engine](steam://store/404790)
   * Gå til [godotengine.org/download/](https://godotengine.org/download/)
   * Brug den første download knap på siden (vi behøver ikke .NET)
   <img width="319" alt="image" src="https://github.com/marpor/codingpirates/assets/8584446/ca9310f6-6816-4ae5-949a-ce9558bf9908">
