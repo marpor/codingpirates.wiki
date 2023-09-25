@@ -83,6 +83,50 @@ Du skule gerne kunne se kassen både under **Scene** til venstre, visuelt i midt
 
 ![Box in Godot](https://github.com/marpor/codingpirates/assets/8584446/3bb1d48d-15a6-4b46-9323-cee27e6ad7c3)
 
+Vi vil gerne have kassen til at være "gulv" i vores 3D scene. 
+
+
+* Træk i de tre markører ![Size Manipulator](https://github.com/marpor/codingpirates/assets/8584446/14ceb241-bcdf-4bd7-87a7-0a34af539135) for at ændre størrelsen på din kasse
+
+![Size Manipulators on Model](https://github.com/marpor/codingpirates/assets/8584446/4ccc454e-9223-4c56-8778-0995ab1e96b6)
+
+* Gør kassen fladere, bredere og dybere, som her:
+
+![Floor](https://github.com/marpor/codingpirates/assets/8584446/feb91c92-1a32-4246-bcb4-104f44d39ec4)
+
+## Kamera
+
+Før vi kan se noget i vores spil skal vi have tilføjet et kamera.
+
+* Sørg for at **Main** er valgt under Scene (dvs. den er markeret med en anden farve).
+  * Hvis den ikke er, så klik en enkelt gang på den.
+
+![Main Selected](https://github.com/marpor/codingpirates/assets/8584446/f552b244-a546-463c-8bc3-e69b7adf22a8)
+
+* Tryk igen på +'et over "Main" for at tilføje en ny **Node**.
+
+Det her kommer vi til at gøre en del, da alt i Godot er bygget op på denne måde. Der er endda en genvejstast Ctrl+A (Cmd+A på Mac).
+
+* Find **Camera3D**, enten ved at kigge under Node3D eller ved at søge efter "camera". Bemærk at alle de røde elementer er til 3D, mens de blå er til 2D.
+* Tryk **Create**
+
+Dit kamera starter med at være placeret midt i gulvet. Det er ikke super praktisk, så lad os flytte det lidt.
+
+* Træk i den Blå og den Grønne pil for at flytte kameraet bagud og opad.
+
+Før:
+
+![Before](https://github.com/marpor/codingpirates/assets/8584446/af3f3495-f79b-4388-9d16-78ad3be659b1)
+
+Efter:
+
+![After](https://github.com/marpor/codingpirates/assets/8584446/ff5296bf-ae8d-4325-b60c-4953b14f0074)
+
+Du kan med fordel prøve at sætte hak i ud for **Preview**, for at se hvad kameraet ser. Det burde se ud i stil med dette:
+
+![Preview](https://github.com/marpor/codingpirates/assets/8584446/d51ea05a-382f-4f14-b39f-a8cda93810c7)
+
+
 
 
 
