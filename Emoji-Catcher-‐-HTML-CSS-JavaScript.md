@@ -254,9 +254,9 @@ _If you already know CSS, feel free to tweak the look and feel some more. You ca
 let gameButtons = document.querySelectorAll('#game button');
 
 // Iterate over each button, so we can hook them up
-for (let but of gameButtons) {
+for (let button of gameButtons) {
   // "Connect" the 'click' event to our 'gameButtonClick' function
-  but.addEventListener("click", gameButtonClick);
+    button.addEventListener("click", gameButtonClick);
 }
 
 // Player clicked a game button
@@ -369,7 +369,7 @@ For this we need to go back to HTML again.
 
 The font is a little off, and the whole thing feels a bit... misaligned. Lets fix it in CSS.
 
- * In `style.css` add the following
+ * In `style.css` update the `html` section to this:
 
 ```css
 html {
@@ -381,8 +381,28 @@ html {
 }
 ```
 
-It still feels a little bit.. misaligned. Let's fix that while we're here.
+Now we just need to update the text for the points counter instead of writing it to the console.
 
+ * Back in ´script.js´ add a new function at the end:
+
+```javascript
+// Set the text of an element
+function setText(id, text) {
+  let element = document.getElementById(id);
+  element.textContent = text;
+}
+```
+
+ * In `function gameButtonClick` replace
+```javascript
+  console.log(counter);
+```
+with
+```javascript
+  setText('counter', counter);
+```
+
+>❓We could of course also just have made a function called `updateCounter` that did exactly this, but since we (hint hint) also want to display the remaining time ⏱️ later, the setText function can be used for both purposes, and it follows the same idea as using `alert` and `console.log`.
 
 
 
@@ -397,7 +417,7 @@ But first, let's make the game *harder* by moving the 🍬 around - literally sp
 We've already got a way to _iterate_ (or loop) over our game buttons. Remember this line from above:
 
 ```javascript
-for (let but of gameButtons) {
+for (let button of gameButtons) {
 ```
 
 We can re-use this to change the emoji on each of the buttons. And throw a bit of randomness in the mix also.
