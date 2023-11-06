@@ -231,7 +231,7 @@ _If you already know CSS, feel free to tweak the look and feel some more. You ca
 
 
 
-# Step 5 - Clicky Buttons
+## Step 5 - Clicky Buttons
 
  * Open `script.js` again and insert this code after the existing code:  
 
@@ -261,7 +261,7 @@ It's good practice to write meaningful comments. Both for others who might read 
 
 
 
-# Step 6 - Right From Wrong
+## Step 6 - Right From Wrong
 
 Ok, those pop-up alerts are getting a bit tedious. Let's try and do something else when we press a button. And let's try to check if we actually click what's _right_.
 
