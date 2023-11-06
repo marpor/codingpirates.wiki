@@ -1,0 +1,369 @@
+# Emoji Catcher
+
+We're going to create a small game 🕹️ where the goal is to catch as many emojis as possible in 1 minute.
+
+We're going to be using both HTML, CSS and JavaScript 🦖, but we're going to take it step by step, and each step will explain exactly what to do add or change.
+
+<!-- * Pay special attention to lines that have a bullet like this!
+
+Other text explains _why_ we do what we do, and some text provides additional background, or opportunities for making the game more unique and _yours_:
+-->
+>💡We're going to make the game in a 🎄**Christmas** 🎄 theme, but, feel free to choose a theme of your own by using different emojis and colors.
+
+If you think this sounds like fun, keep on reading 📖 We'll soon start coding! 🧑‍💻
+
+
+
+## Step 0 - It Begins
+
+We will first need a few files where we can add _our_ code, and the HTML file first needs some basic code to even show something as simple as "Hello World".
+
+> If you've used prototyping tools like CodePen or JsFiddle before, they hide the files, and just show _your_ code. On replit, it shows you all the files and all the code, so you can learn how real websites are built, because it _is_ a real website. 
+
+On Replit, when you create a new Repl with the ``HTML, CSS, JS`` template, you get the basic framework for a page that shows "Hello World".
+
+In this tutorial, we've already done this, so the files are ready for you!
+
+Let's see what it looks like:
+
+ * Press the Run button (at the top of the screen) ![Run](assets/run-button.png) 
+
+This will show your page in the pane to the right called **Webview**.
+
+Not very exciting... _yet_!
+
+
+
+## Step 1 - Make it Yours!
+
+_Hello World_ is not really what we're aiming for here, so let's replace it with the name of our game.
+
+>💡We'll use **"Emoji Catcher"** in the instructions, but feel free to come up with a cool name of your own!
+
+ * Replace `Hello World` with `Emoji Catcher` in the `title` tag, so it looks like this:
+
+```html
+  <title>Emoji Catcher</title>
+```
+
+ * After `<body>` tag replace `Hello World` with `Emoji Catcher`, and add a `h1` tag around it to make it large:
+
+```html
+<body>
+  <h1>Emoji Catcher</h1>
+```
+
+ * Press **Run** to see your changes
+
+![Webview](assets/step1a.png)
+
+ * Press the **New Tab** button to see what your game looks like outside of replit ![New Tab](assets/new-tab.png)
+ * _Optional:_ Look at the address from the address bar in your browser.  
+ If you copy and share this with others, they can see your game right away...
+
+
+
+## Step 2 - Button Up!
+
+Let's get started, and make a Start. A Start button to be more specific. A game needs a Start button!
+
+ * Add this line just below ```<h1>Emoji Catcher</h1>```:
+
+```html
+  <button>Start</button>
+```
+
+The body section of your code should now look like this:
+```html
+<body>
+  <h1>Emoji Catcher</h1>
+
+  <button>Start</button>
+
+  <script src="script.js"></script>
+</body>
+```
+ * Press *Run* to see your changes:
+
+![Webview](assets/step2a.png)
+
+Exciting, right?
+
+Ok, maybe not _super_ exciting. But we'll get there!
+
+Let's first make the button _do_ something.
+
+ * **Change** the `button` line to this:
+
+```html
+  <button onclick="alert('Hello World!')">Start</button>
+```
+
+ * Press Run, and click the Start button
+
+Pure _Magic_ 🧙 right?
+
+OK, maybe not _quite_ magical yet... But what we have there between the two " characters is in fact our very first JavaScript code: 
+```javascript
+alert('Hello World')
+```
+
+
+
+## Step 3 - Button Script
+
+_But this is a HTML file!?_
+
+Yes, you're right. HTML allows _embedding_ of both JavaScript and CSS on certain _attributes_, and this can sometimes be super handy. But let's try the _other_ way also.
+
+We'll do the equivalent, but this time hooking it up in our JavaScript file.
+
+ * Remove the `onclick` attribute from the button
+ * Add an `id` attribute with the value `start`
+
+The button line should now look like this:
+```html
+  <button id="start">Start</button>
+```
+
+_The `id` is not strictly necessary, but it gives us a convenient way to refer to our start button from our script._
+
+ * Open `script.js` from the Files area
+ * Enter the following code:
+```javascript
+let startButton = document.getElementById('start');
+
+startButton.onclick = startClicked;
+
+function startClicked() {
+  alert('Start clicked!');
+}
+```
+ * Try running your project again.
+
+The behavior (and amount of magic!) should be exactly the same as before - but this time with _more_ code.
+
+>❓In general, you should never have code that doesn't have a purpose, but as with most things, it's a balance, and in this case the purpose of the longer code is that it allows us to _scale_ our game. While the shortcut we used before can be super handy, it's not scalable to building a full game!
+
+
+
+## Step 4 - Buttons Buttons Buttons!
+
+In this step we're going to make the basic game board, with some Emojis to clicking.
+
+ * Add the following code below your start button line:
+
+```html
+  <button>🥦</button>
+```
+_You can type emojis by pressing **Win + .** (on Windows) or the **Globe key** (on Mac), then type in a word to search.  
+Or use a site such as https://unicode.party/_
+
+The body section of your code should now look like this:
+```html
+<body>
+  <h1>Emoji Catcher</h1>
+
+  <button id="start">Start</button>
+
+  <button>🥦</button>
+
+  <script src="script.js"></script>
+</body>
+```
+ * Press *Run* to see your changes:
+
+![Webview](assets/step2a.png)
+
+It's a bit annoying that the Start button is on the same line as our emoji button.
+
+ * Add a `div` around the button, to give it some space. We'll also give it an `id` so we can get at this from our script
+
+```html
+<div id="game">
+  <button>🥦</button>
+</div>
+```
+
+ * Now, add some more buttons, so that you have 9 in total. For each 3 buttons, add a `<br/>` (break) tag to make a new line:
+
+```html
+<div id="game">
+  <button>🥦</button>
+  <button>🍬</button>
+  <button>🥦</button>
+  <br />
+  <button>🥦</button>
+  <button>🥦</button>
+  <button>🥦</button>
+  <br />
+  <button>🥦</button>
+  <button>🥦</button>
+  <button>🥦</button>
+</div>
+```
+
+![Webview](assets/step2b.png)
+
+It's starting to look a little bit like a game.
+
+We'll get back to adjusting the style 🎨, but we'll do a little bit now - make the buttons larger, so it's easier to test our game during development.
+
+ * Open `style.css` from the **Files** area
+ * Add the following CSS code to at the end:
+
+```css
+button {
+  font-size: 20pt;
+  margin: 4pt;
+}
+```
+
+`button` adds a CSS "rule" that will apply every `<button>` tag. Pay attention to the `{` and `}` as they serve as the start and end of the rule!  
+`font-size` will make the emojis larger (which in turn will make the buttons larger).  
+`margin` makes a bit of room between the buttons.
+
+It should look like this now:
+
+![Webview](assets/step2c.png)
+
+_If you already know CSS, feel free to tweak the look and feel some more. You can get far with `background-color`, `color` on **html** and `border` on **button**._
+
+
+
+# Step 5 - Clicky Buttons
+
+ * Open `script.js` again and insert this code after the existing code:  
+
+```javascript
+// Get all of our game buttons
+// The #game part makes sure we don't get any buttons outside our div with id="game"
+let gameButtons = document.querySelectorAll('#game button');
+
+// Iterate over each button, so we can hook them up
+for (let but of gameButtons) {
+  // "Connect" the 'click' event to our 'gameButtonClick' function
+  but.addEventListener("click", gameButtonClick);
+}
+
+// Player clicked a game button
+function gameButtonClick(event) {
+  // event.target is the button, and textContent is the emoji that we put there
+  let emoji = event.target.textContent;
+  alert(emoji);
+}
+```
+
+> _Note that lines starting with `//` are **comments** and explain what the following line(s) does and/or why we need it.  
+It's good practice to write meaningful comments. Both for others who might read your code later, but also for yourself in a few months or years, when you might come back to improve your glorious game - or fix a bug 🪲_
+
+ * Run the game, and click a few emojis **and** the start button to test it works as expected
+
+
+
+# Step 6 - Right From Wrong
+
+Ok, those pop-up alerts are getting a bit tedious. Let's try and do something else when we press a button. And let's try to check if we actually click what's _right_.
+
+In our example, _candies_ 🍬 are right!
+
+Let's make a counter for the candies (or whatever you've chosen in your version of the game).
+
+ * Add the following line to `script.js` - before the `gameButtonClick` function:
+
+```javascript
+// Number of 'right' emojis clicked
+let counter = 0;
+```
+
+ * And update `gameButtonClick` so it looks like this:
+
+```javascript
+// Player clicked a game button
+function gameButtonClick(event) {
+  // event.target is the button, and textContent is the emoji that we put there
+  let emoji = event.target.textContent;
+
+  // If we clicked the 'right' emoji, increment counter
+  if (emoji === '🍬') {
+    counter += 1;
+  }
+  
+  alert(counter);
+}
+```
+
+But the alert boxes are still rather tedious. Let's try something else...
+
+
+
+## Step 7 - The CONSOLE
+ * In the `gameButtonClick` function, replace `alert` with `console.log`, so the line looks like this:
+
+```javascript
+// Player clicked a game button
+function gameButtonClick(event) {
+  // event.target is the button, and textContent is the emoji that we put there
+  let emoji = event.target.textContent;
+
+  // If we clicked the 'right' emoji, increment counter
+  if (emoji === '🍬') {
+    counter += 1;
+  }
+
+  console.log(counter);
+}
+```
+
+Voila! The alert boxes are gone! But... where did our message (the count) go?
+
+ * In Replit, press the **Devtools** button in the Webview  
+  ![Devtools](assets/devtools-button.png)
+
+This will show an area with _Developer Tools_, including the **_Console_**. Anytime your code calls a `console.log` a new line will be added to the Console containing a textual version of whatever you pass as arguments (in this case `counter`).
+
+Here's what it can look like after clicking a few buttons:
+
+![Console](assets/console.png)
+
+The circled numbers in front of some lines appear if you call `console.log` with the _same_ text **multiple** times.
+
+> ❗Remember `alert` and `console.log`. They can be your best friends when you are trying out new code or _debugging_ - the black art of finding and fixing problems (bugs) in code.
+
+ * If you need the room on your screen, press the _Devtools_ button again to hide the Console
+
+
+
+## Step 8 - On Screen
+
+Now, since the counter is actually part of the game, we should probably show it to the player as part of the game instead.
+
+For this we need to go back to HTML again.
+
+ * In `index.html` add this **before** `<div id="game">`:
+
+```html
+<div id="hud">
+  Points: <span id="counter">0</span>
+</div>
+```
+
+The font is a little off, so let's add this in 
+
+ * Back 
+
+
+## Step 9 - The Hard Part
+
+Nice work so far. The game is a little easy though. And _long_. We kind of need an ending.
+
+But first, let's make the game *harder* by moving the 🍬 around - literally speaking.
+
+We've already got a way to _iterate_ (or loop) over our game buttons. Remember this line from above:
+
+```javascript
+for (let but of gameButtons) {
+```
+
+We can re-use this to change the emoji on each of the buttons. And throw a bit of randomness in the mix also.
+
