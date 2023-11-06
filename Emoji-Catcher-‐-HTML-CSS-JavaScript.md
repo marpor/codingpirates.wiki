@@ -1,7 +1,7 @@
 # Emoji Catcher
 
 
-We're going to create a small game 🕹️ where the goal is to catch as many emojis as possible in 1 minute.
+We're going to create a small game 🕹️ where the goal is to catch as many emojis as possible in 1 minute. If you've ever played whac-a-mole, this will feel familiar.
 
 We're going to be using both HTML, CSS and JavaScript 🦖, but we're going to take it step by step, and each step will explain exactly what to do add or change.
 
@@ -9,7 +9,7 @@ We're going to be using both HTML, CSS and JavaScript 🦖, but we're going to t
 
 Other text explains _why_ we do what we do, and some text provides additional background, or opportunities for making the game more unique and _yours_:
 -->
->💡We're going to make the game in a 🎄**Christmas**🎄 theme, but, feel free to choose a theme of your own by using different emojis and colors.
+>💡Since Christmas is getting close, we're going to make the game in a 🎄**Christmas**🎄 theme, but, feel free to choose a theme of your own by using different emojis and colors.
 
 If you think this sounds like fun, keep on reading 📖 We'll soon start coding! 🧑‍💻
 
@@ -280,7 +280,7 @@ It's good practice to write meaningful comments. Both for others who might read 
 
 Ok, those pop-up alerts are getting a bit tedious. Let's try and do something else when we press a button. And let's try to check if we actually click what's _right_.
 
-In our example, _candies_ 🎄 are right!
+In our example, 🎄 are right - anything else is not!
 
 Let's make a counter for the candies (or whatever you've chosen in your version of the game).
 
@@ -410,7 +410,9 @@ with
 
 
 
-Nice work so far. The game is a little easy though. And _long_. We kind of need an ending.
+Nice work so far 👏
+
+The game is a little easy though. And _long_. We kind of need an ending.
 
 But first, let's make the game *harder* by moving the 🎄 around - literally speaking.
 
@@ -453,4 +455,103 @@ Now, it would be nice if the initial board is also random. Fortunately that's ea
 
 >❓Code at the topmost level in the script will be run when the script is loaded.
 > This _can_ be a problem, but in our case we've made sure that the `<script>` tag that loads the script is at the _end_ of the HTML file, which means all of the HTML structure is already in place at that time.
+
+
+## Step 10 - Harder!
+
+Ok, ok, with just two emojis to pick from, the game is still rather easy. Let's fix that...
+
+ * Make the array of emojis in `mixItUp` longer:
+
+```javascript
+  let emojis = ['🎄', '🦌', '🌲', '⭐', '❄️', '🔔', '🎁', '⛄', '🎉'];
+```
+
+That ought to fix it, right?... Right?
+
+ * Press Run and test the game
+
+Ok, so sometime we still get multiple 'right' emojis. That's maybe not _so_ bad... But (and you've probably noticed this by now) sometimes we will get **no** right emojis at all 😒 And that kind of breaks the game 🪲🪳🕷️
+
+Back to the drawing board... This random business is kind of tricky.
+
+Rather than trying to 'fix' the list or the random function, let's try a different approach.
+
+What if we leave the 'right' emoji out of the list, and then just choose a (random) button to become the bearer of the right emoji?
+
+Let's try that...
+
+ * Here's an updated version of `mixItUp`
+
+```javascript
+function mixItUp() {
+  // An array of 'wrong' emojis to pick fro
+  let wrongEmojis = ['🦌', '🌲', '⭐', '❄️', '🔔', '🎁', '⛄', '🎉'];
+  for (let button of gameButtons) {
+    // Randomly select a wrong emoji
+    let randomIndex = Math.floor(Math.random() * wrongEmojis.length);
+    let randomWrong = wrongEmojis[randomIndex];
+    button.textContent = randomWrong;
+  }
+
+  // Add the 'right' one to a random button 
+  let rightEmoji = '🎄';
+  let randomIndex = Math.floor(Math.random() * gameButtons.length);
+  let randomButton = gameButtons[randomIndex];
+  randomButton.textContent = rightEmoji;
+}
+```
+
+ * Try it - it _should_ work now
+
+
+
+## Step 11 - Something Smells in Here
+
+
+
+Still, there's a bit of a "smell" to this code. As an aspiring software rockstar 🧑‍🎤 we can't have that!
+
+We've kind of repeated ourselves with this Math random code. Also known as REPETITION 😨 or _the bane of good code_ †. It would be nice to have a little function that just picked random element from an array, and gave us that.
+
+Bad news first: JavaScript doesn't come with one.  
+Good news: We can easily make one! In fact, we already have the "brains" of this function - twice even!
+
+ * Add the following function to `script.js`
+
+```javascript
+function pickRandom(array) {
+  let randomIndex = Math.floor(Math.random() * array.length);
+  let randomElement = gameButtons[randomIndex];
+  return randomElement;
+}
+```
+
+* And now we can simplify `mixItUp` to this:
+
+```javascript
+function mixItUp() {
+  // An array of 'wrong' emojis to pick fro
+  let wrongEmojis = ['🦌', '🌲', '⭐', '❄️', '🔔', '🎁', '⛄', '🎉'];
+  for (let button of gameButtons) {
+    button.textContent = pickRandom(wrongEmojis);
+  }
+
+  // Add the 'right' one to a random button 
+  let rightEmoji = '🎄';
+  let randomButton = pickRandom(gameButtons);
+  randomButton.textContent = rightEmoji;
+}
+```
+
+Better, right? Notice how we don't even need the comment that we're picking a random wrong emoji because that's literally what the code says in plain English - only mashed together a little bit, because this is code afterall.
+
+Code `pickRandom(wrongEmojis)`.  
+English `pick random from wrong emojis`.  
+Close enough?
+
+> † While it is a very good rule of thumb to avoid repetition, there _are_ exceptions. A more important rule is that your first and foremost code should be easy to _read_ ‡. By others, but also by future you. We're going to try to do _both_ here.
+
+> ‡ Really, another exception? (Yes) Readability may *sometimes* have to make way in the name of PERFORMANCE - that is the holy grail 🏆 sought for by software developers around the globe (and beyond, I suspect). But (and many of said )
+
 
