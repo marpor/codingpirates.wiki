@@ -9,7 +9,7 @@ We're going to be using both HTML, CSS and JavaScript 🦖, but we're going to t
 
 Other text explains _why_ we do what we do, and some text provides additional background, or opportunities for making the game more unique and _yours_:
 -->
->💡We're going to make the game in a 🎄**Christmas** 🎄 theme, but, feel free to choose a theme of your own by using different emojis and colors.
+>💡We're going to make the game in a 🎄**Christmas**🎄 theme, but, feel free to choose a theme of your own by using different emojis and colors.
 
 If you think this sounds like fun, keep on reading 📖 We'll soon start coding! 🧑‍💻
 
@@ -165,7 +165,7 @@ In this step we're going to make the basic game board, with some Emojis to click
  * Add the following code below your start button line:
 
 ```html
-  <button>🥦</button>
+  <button>❄️</button>
 ```
 _You can type emojis by pressing **Win + .** (on Windows) or the **Globe key** (on Mac), then type in a word to search.  
 Or use a site such as https://unicode.party/_
@@ -177,7 +177,7 @@ The body section of your code should now look like this:
 
   <button id="start">Start</button>
 
-  <button>🥦</button>
+  <button>❄️</button>
 
   <script src="script.js"></script>
 </body>
@@ -192,7 +192,7 @@ It's a bit annoying that the Start button is on the same line as our emoji butto
 
 ```html
 <div id="game">
-  <button>🥦</button>
+  <button>❄️</button>
 </div>
 ```
 
@@ -200,17 +200,17 @@ It's a bit annoying that the Start button is on the same line as our emoji butto
 
 ```html
 <div id="game">
-  <button>🥦</button>
-  <button>🍬</button>
-  <button>🥦</button>
+  <button>❄️</button>
+  <button>🎄</button>
+  <button>❄️</button>
   <br />
-  <button>🥦</button>
-  <button>🥦</button>
-  <button>🥦</button>
+  <button>❄️</button>
+  <button>❄️</button>
+  <button>❄️</button>
   <br />
-  <button>🥦</button>
-  <button>🥦</button>
-  <button>🥦</button>
+  <button>❄️</button>
+  <button>❄️</button>
+  <button>❄️</button>
 </div>
 ```
 
@@ -280,7 +280,7 @@ It's good practice to write meaningful comments. Both for others who might read 
 
 Ok, those pop-up alerts are getting a bit tedious. Let's try and do something else when we press a button. And let's try to check if we actually click what's _right_.
 
-In our example, _candies_ 🍬 are right!
+In our example, _candies_ 🎄 are right!
 
 Let's make a counter for the candies (or whatever you've chosen in your version of the game).
 
@@ -300,7 +300,7 @@ function gameButtonClick(event) {
   let emoji = event.target.textContent;
 
   // If we clicked the 'right' emoji, increment counter
-  if (emoji === '🍬') {
+  if (emoji === '🎄') {
     counter += 1;
   }
   
@@ -324,7 +324,7 @@ function gameButtonClick(event) {
   let emoji = event.target.textContent;
 
   // If we clicked the 'right' emoji, increment counter
-  if (emoji === '🍬') {
+  if (emoji === '🎄') {
     counter += 1;
   }
 
@@ -412,7 +412,7 @@ with
 
 Nice work so far. The game is a little easy though. And _long_. We kind of need an ending.
 
-But first, let's make the game *harder* by moving the 🍬 around - literally speaking.
+But first, let's make the game *harder* by moving the 🎄 around - literally speaking.
 
 We've already got a way to _iterate_ (or loop) over our game buttons. Remember this line from above:
 
@@ -421,4 +421,36 @@ for (let button of gameButtons) {
 ```
 
 We can re-use this to change the emoji on each of the buttons. And throw a bit of randomness in the mix also.
+
+ * Add the following function to `script.js`. It's a bit rough, but it's a start.
+
+```javascript
+function mixItUp() {
+  // An array of emojis to pick from
+  let emojis = ['🎄', '❄️'];
+  for (let button of gameButtons) {
+    // Randomly select a emoji
+    let randomIndex = Math.floor(Math.random() * emojis.length);
+    let randomEmoji = emojis[randomIndex];
+    button.textContent = randomEmoji;
+  }
+}
+```
+
+We also need to actually _call_ the function, or it won't do us much good.
+
+ * At the end of the `gameButtonClick` function, add this line:
+
+```javascript
+  mixItUp();
+```
+
+ * Run the game to try it out!
+
+Now, it would be nice if the initial board is also random. Fortunately that's easy.
+
+ * Add the same line again, this time at the very end of `script.js` - outside of all the functions.
+
+>❓Code at the topmost level in the script will be run when the script is loaded.
+> This _can_ be a problem, but in our case we've made sure that the `<script>` tag that loads the script is at the _end_ of the HTML file, which means all of the HTML structure is already in place at that time.
 
