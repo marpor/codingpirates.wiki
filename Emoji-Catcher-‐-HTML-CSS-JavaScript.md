@@ -522,7 +522,7 @@ Good news: We can easily make one! In fact, we already have the "brains" of this
 ```javascript
 function pickRandom(array) {
   let randomIndex = Math.floor(Math.random() * array.length);
-  let randomElement = gameButtons[randomIndex];
+  let randomElement = array[randomIndex];
   return randomElement;
 }
 ```
@@ -552,6 +552,127 @@ Close enough?
 
 > † While it is a very good rule of thumb to avoid repetition, there _are_ exceptions. A more important rule is that your first and foremost code should be easy to _read_ ‡. By others, but also by future you. We're going to try to do _both_ here.
 
-> ‡ Really, another exception? (Yes) Readability may *sometimes* have to make way in the name of PERFORMANCE - that is the holy grail 🏆 sought for by software developers around the globe (and beyond, I suspect). But (and many of said )
+> ‡ Really, another exception? (Yes) Readability may *sometimes* have to make way in the name of PERFORMANCE 🏎️ - the holy grail 🏆 sought for, by software developers around the globe (and beyond, I suspect). But that is hardly a priority for our tiny little game at this point.
+
+Apologies for the slight detour, but this readability stuff is important. And it only becomes more important as a project grows larger.
+
+Back on track...
 
 
+
+## Step 12 - Ending This
+
+
+
+Ok, while we're not _quite_ at the end of this Tutorial, we do need a way to end the game 🏳️
+
+We started out by stating that the game should last for 1 minute. Lets maybe try that.
+
+Also, our good old Start Button should finally come to good use! It's been sitting there idle all this time (sorry Start Button, and thanks for your patience!).
+<!--
+In JavaScript, we've got multiple options for dealing with Time.
+
+We can keep track of the time that has passed since a certain point in time. This is the more accurate option as it uses the actual clock in the computer, but requires more code to set up, and also to handle the time calculations.
+
+We have also got a handy function called 'setTimeout' which allows us to run code at some point in the future. It's pretty cool, and while it sadly can't make us time travel, it's super easy to use and plenty powerful for what we're going to do here.
+-->
+But first, let's make a place where we can show the remaining time, and a way to keep track of the remaining time.
+
+ * In `index.html`, add this just before the Points line
+```html
+  Time: <span id="time">0</span> s</br>
+```
+* In `script.js`, add this after the `startClicked` function
+
+```javascript
+let secondsLeft = 0;
+
+function gameTick() {
+  setText('time', secondsLeft);
+
+  secondsLeft -= 1;
+  
+  if (secondsLeft <= 0) {
+    alert("Game Over!");
+  }
+  else {
+    setTimeout(gameTick, 1000);
+  }
+}
+```
+
+ * And update the `startClicked` function to this:
+
+```javascript
+function startClicked() {
+  secondsLeft = 60;
+  gameTick();
+}
+```
+
+>❗While testing the game, it can be nice to lower this to something like `secondsLeft = 5`.
+
+
+
+## Step 13 - Finishing Touches
+
+
+
+13... Isn't that unlucky? Not really. Besides this is really the 14th step because we start with 0. Just like JavaScript does 0 is the first element in an array, and 13 is the 14th!
+
+Anyway, we digress. And we've still got some work to do.
+
+First of all, having the Start button still around after you've Started the game is not very nice, and also it can cause problems if you press it multiple times (because we'll end up with multiple timers running in parallel). Try it, and if you get stuck in Game Over alerts, reloading the page will set you free!
+
+ * Add this to `startClicked` to **hide** the start button when it's clicked:
+
+```javascript
+  startButton.style.display = "none";
+```
+
+ * Add this to `gameTick`, just after the `alert` call:
+```javascript
+  // Show the start button again, by removing (with null) the override set to hide it
+  startButton.style.display = null;
+```
+> We're adding an elaborate comment here, because it's not really obvious that `null` will have the effect of _showing_ the button again.
+
+
+
+# Step 14 - Excercises
+
+
+
+_Phew. We didn't end on 13 afterall!_
+
+So we've got a game, and it's pretty awesome, right?
+
+Can it get any better?
+
+Maybe?
+
+Here's a few ideas:
+
+* Using the code from Step 13, make two small helper functions and use them like this instead of the code we added in Step 13:  
+  `hide('start')` and `show('start')`.  
+  Hint: You'll need the first line from `setText` to look up an element from it's id.
+  
+* Before start, hide Time and Points.  
+  Hint: `hide('hud')`
+  
+* Change the button styles to match your chosen theme.  
+  Hint: CSS `border` and `color`. Google can help
+  
+* Change the background color to match your chosen theme.  
+  Hint: CSS `background-color`.
+  
+* Deduct a point if you click a wrong emoji.  
+  Hint: `else` and `counter -= 1`
+  
+* Add CSS animations when clicking the buttons.
+
+But I'm sure your own ideas are way better. You'll probably need Google, but there's also an AI button in Replit that you might want to try out. 
+
+I can't wait to see what you've made!
+
+/Marken
