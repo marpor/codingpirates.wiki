@@ -1,5 +1,6 @@
 # Emoji Catcher
 
+
 We're going to create a small game 🕹️ where the goal is to catch as many emojis as possible in 1 minute.
 
 We're going to be using both HTML, CSS and JavaScript 🦖, but we're going to take it step by step, and each step will explain exactly what to do add or change.
@@ -15,6 +16,8 @@ If you think this sounds like fun, keep on reading 📖 We'll soon start coding!
 
 
 ## Step 0 - It Begins
+
+
 
 We will first need a few files where we can add _our_ code, and the HTML file first needs some basic code to even show something as simple as "Hello World".
 
@@ -35,6 +38,8 @@ Not very exciting... _yet_!
 
 
 ## Step 1 - Make it Yours!
+
+
 
 _Hello World_ is not really what we're aiming for here, so let's replace it with the name of our game.
 
@@ -64,6 +69,8 @@ _Hello World_ is not really what we're aiming for here, so let's replace it with
 
 
 ## Step 2 - Button Up!
+
+
 
 Let's get started, and make a Start. A Start button to be more specific. A game needs a Start button!
 
@@ -112,6 +119,8 @@ alert('Hello World')
 
 ## Step 3 - Button Script
 
+
+
 _But this is a HTML file!?_
 
 Yes, you're right. HTML allows _embedding_ of both JavaScript and CSS on certain _attributes_, and this can sometimes be super handy. But let's try the _other_ way also.
@@ -148,6 +157,8 @@ The behavior (and amount of magic!) should be exactly the same as before - but t
 
 
 ## Step 4 - Buttons Buttons Buttons!
+
+
 
 In this step we're going to make the basic game board, with some Emojis to clicking.
 
@@ -233,6 +244,8 @@ _If you already know CSS, feel free to tweak the look and feel some more. You ca
 
 ## Step 5 - Clicky Buttons
 
+
+
  * Open `script.js` again and insert this code after the existing code:  
 
 ```javascript
@@ -262,6 +275,8 @@ It's good practice to write meaningful comments. Both for others who might read 
 
 
 ## Step 6 - Right From Wrong
+
+
 
 Ok, those pop-up alerts are getting a bit tedious. Let's try and do something else when we press a button. And let's try to check if we actually click what's _right_.
 
@@ -298,6 +313,8 @@ But the alert boxes are still rather tedious. Let's try something else...
 
 
 ## Step 7 - The CONSOLE
+
+ 
  * In the `gameButtonClick` function, replace `alert` with `console.log`, so the line looks like this:
 
 ```javascript
@@ -336,6 +353,8 @@ The circled numbers in front of some lines appear if you call `console.log` with
 
 ## Step 8 - On Screen
 
+
+
 Now, since the counter is actually part of the game, we should probably show it to the player as part of the game instead.
 
 For this we need to go back to HTML again.
@@ -348,12 +367,28 @@ For this we need to go back to HTML again.
 </div>
 ```
 
-The font is a little off, so let's add this in 
+The font is a little off, and the whole thing feels a bit... misaligned. Lets fix it in CSS.
 
- * Back 
+ * In `style.css` add the following
+
+```css
+html {
+  height: 100%;
+  width: 100%;
+  font-size: 16pt;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center
+}
+```
+
+It still feels a little bit.. misaligned. Let's fix that while we're here.
+
+
 
 
 ## Step 9 - The Hard Part
+
+
 
 Nice work so far. The game is a little easy though. And _long_. We kind of need an ending.
 
