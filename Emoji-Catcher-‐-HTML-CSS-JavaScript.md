@@ -655,21 +655,25 @@ Here's a few ideas:
 
 * Using the code from Step 13, make two small helper functions and use them like this instead of the code we added in Step 13:  
   `hide('start')` and `show('start')`.  
-  Hint: You'll need the first line from `setText` to look up an element from it's id.
+  Hint: You'll need the first line from `setText` to look up an element from it's id
   
 * Before start, hide Time and Points.  
   Hint: `hide('hud')`
-  
+
+* Replace the Game Over `alert` with a `<div id="gameover">` that get's shown instead.  
+  Hint: You'll need the `show` and `hide` functions again
+
 * Change the button styles to match your chosen theme.  
   Hint: CSS `border` and `color`. Google can help
   
 * Change the background color to match your chosen theme.  
-  Hint: CSS `background-color`.
+  Hint: CSS `background-color`
   
 * Deduct a point if you click a wrong emoji.  
   Hint: `else` and `counter -= 1`
   
-* Add CSS animations when clicking the buttons.
+* Add animation when clicking the buttons.  
+  Hint: `button:active { transition: 0.1s; transform: scale(1.1); }`
 
 But I'm sure your own ideas are way better. You'll probably need Google, but there's also an AI button in Replit that you might want to try out. 
 
