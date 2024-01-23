@@ -1,3 +1,7 @@
+This is just a copy of the content on the live tutorial on Replit. I recommend that you go there instead for a better experience:
+
+* [Emoji Catcher Tutorial](https://replit.com/@marpor/Emoji-Catcher-Tutorial)
+
 # Emoji Catcher
 
 
