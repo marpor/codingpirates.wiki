@@ -17,6 +17,11 @@ Indtil videre drejer det sig om lidt tutorials:
 * [Godot's Hidden Level/Map Editor](https://www.youtube.com/watch?v=BUjCtwLO0S8) (YouTube. Godot 3, men burde være OK til 4 også)
 * [2D Space Shooter](https://kidscancode.org/godot_recipes/4.x/games/first_2d/index.html)
 
+# JavaScript Tutorials
+
+* [Emoji Catcher Tutorial](https://replit.com/@marpor/Emoji-Catcher-Tutorial)
+* [Emoji Clicker Template](https://replit.com/@marpor/Emoji-Clicker)
+
 # Templates / Demo Projects
 
 * https://github.com/marpor/PixelAdventure (Godot 3 - 2D)
