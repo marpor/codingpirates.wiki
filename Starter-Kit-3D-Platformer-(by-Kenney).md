@@ -32,7 +32,7 @@ In this guide, however, we will use a specific, _and awesome_ template available
  * Click on the the *Asset Library Projects* tab
  * In the Search Field, type "Kenney"
 
-![Asset Library, Kenney](https://github.com/marpor/codingpirates/assets/8584446/abc515df-fc05-42ed-8109-fe9bf501effc)
+![Asset Library, Kenney](https://github.com/marpor/codingpirates/assets/8584446/5aa6c45c-0f1f-4a85-9617-2712527f326c)
 
  * Click "Starter Kit 3D Platformer"
  * Press Download
