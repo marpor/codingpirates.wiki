@@ -1,3 +1,6 @@
+IKKE FÆRDIG!!!
+
+
 I denne vejledning vil i komme til at lave en lille 3D scene, med kugler der falder ned og overholder fysikkens regler.
 
 I vejledningen er de enkelte ting man skal gøre, opstillet som disse:
