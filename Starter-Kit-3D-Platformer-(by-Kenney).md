@@ -1,12 +1,20 @@
 This is a short guide to show you how to get started with the 3D Platformer Starter Kit by Kenney.
 
+
+
 # Godot?
+
+
 
 If this is your first Godot Tutorial, you may want to:
 
 * Read [Introduction to Godot](https://docs.godotengine.org/en/stable/getting_started/introduction/introduction_to_godot.html)
 
+
+
 # Download and "Install" Godot
+
+
 
 * Go to www.godotengine.org
 * Click the "Download Latest" button
@@ -23,7 +31,11 @@ It may look slightly different depending on your version of Windows, or on Mac, 
 
 * *Double-Click* on the file you just unpacked to start Godot
 
+
+
 # The Project Manager
+
+
 
 The first thing you see in Godot is the Project Manager:
 
@@ -33,7 +45,11 @@ If you've used Godot before, it will list your previous projects here.
 
 In the Future, you can create new projects and open existing projects from here.
 
+
+
 # Start with a Template
+
+
 
 In this guide, however, we will use a specific, _and awesome_ template available in the Asset Library.
 
@@ -60,7 +76,11 @@ After a short while, the Godot Editor appears and it should look something like 
 
 ![starter3dplatform_main](https://github.com/marpor/codingpirates/assets/8584446/087f1d4b-88fc-4e8a-8901-f45a3b2f4d11)
 
+
+
 # Try it out
+
+
 
 * Press F5 or click the Run project button to try out "your" new shiny 3D platformer game.
 
@@ -75,20 +95,32 @@ That was pretty awesome, right? Many thanks to Kenney for that!
 
 Now, let's try and see if we can figure out what's going on here...
 
+
+
 # The Godot Editor
+
+
 
 If this is your first experience with Godot, now is a good time to:
 
 * Read [Overview of Godot's key concepts](https://docs.godotengine.org/en/stable/getting_started/introduction/key_concepts_overview.html)
 * Read [First look at Godot's editor](https://docs.godotengine.org/en/stable/getting_started/introduction/first_look_at_the_editor.html#id1)
 
+
+
 # What's included anyway?
+
+
 
 This is a pretty full featured game already, as evidenced by the stuff already in *FileSystem* and the already loaded scene "main".
 
 This guide, however, is about as hands on as they come, so let's not get distracted by all of this just yet. Let's try and **change some stuff**.
 
+
+
 # Looking around in 3D
+
+
 
 While the controls in the game are pretty typical, navigating the 3D view is a little more complex, so to get you started here's a few tips:
 
@@ -104,6 +136,12 @@ While the controls in the game are pretty typical, navigating the 3D view is a l
 # Changing things
 
 Ok, what would be a fun thing to try first?
+
+
+
+# Moving things
+
+
 
 Let's try to move that coin next to the player up a bit so we have to jump to get it.
 
@@ -126,6 +164,12 @@ When selected it should look like this:
 
 Ok, that was fun... ish.. how about adding some more coins?
 
+
+
+# Duplication!
+
+
+
 * Select the coin again
 * Press Ctrl+D (or Cmd+D on Mac) to Duplicate the coin
 
@@ -144,6 +188,12 @@ Ok, that's it. The game is perfect!
 Right?
 
 Ok... Maybe it can get a little bit better... Let's duplicate some more stuff!
+
+
+
+# More duplication
+
+
 
 You've probably guessed this already, but what we just did with the coins also work for the platforms and clouds, and *even the player* (!).
 
