@@ -163,7 +163,7 @@ Ok, that was fun... ish.. how about adding some more coins?
 
 
 
-# Duplication!
+# Duplicating stuff
 
 
 
@@ -188,7 +188,7 @@ Ok... Maybe it can get a little bit better... Let's duplicate some more stuff!
 
 
 
-# More duplication
+# More and more
 
 
 
