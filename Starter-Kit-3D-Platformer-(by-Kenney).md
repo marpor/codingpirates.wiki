@@ -40,7 +40,7 @@ In this guide, however, we will use a specific, _and awesome_ template available
  * Click on the the *Asset Library Projects* tab
  * In the Search Field, type "Kenney"
 
-![Asset Library, Kenney](https://github.com/marpor/codingpirates/assets/8584446/5aa6c45c-0f1f-4a85-9617-2712527f326c)
+![Asset Library, Kenney](https://github.com/marpor/codingpirates/assets/8584446/4b00287e-709e-46f5-b1f8-9f5caff93839)
 
  * Click "Starter Kit 3D Platformer"
  * Press Download
@@ -52,7 +52,7 @@ In this guide, however, we will use a specific, _and awesome_ template available
  * Press Create Folder
  * Press Install & Edit
 
-You may get an error like this, which you can safely just OK.
+You may get a warning like this. That's fine. Just click OK.
 
 ![godot_41warning42](https://github.com/marpor/codingpirates/assets/8584446/5b80ca3b-dc1e-4c2e-a051-11cfd4477ca4)
 
@@ -64,16 +64,17 @@ After a short while, the Godot Editor appears and it should look something like 
 
 * Press F5 or click the Run project button to try out "your" new shiny 3D platformer game.
 
+![godot_runproject](https://github.com/marpor/codingpirates/assets/8584446/8237b1a5-75a9-4e19-83d2-cabb74dd1e32)
+
 The game controls are:
 * Move: W, A, S, D keys
 * Jump and double-jump: Spacebar
 * Quit: F8 (or one of the platform specific ways to close an application like Alt+F4, Cmd+Q etc.)
 
-![godot_runproject](https://github.com/marpor/codingpirates/assets/8584446/8237b1a5-75a9-4e19-83d2-cabb74dd1e32)
+That was pretty awesome, right? Many thanks to Kenney for that!
 
-Done already... That was pretty awesome, right? Many thanks to Kenney for that!
+Now, let's try and see if we can figure out what's going on here...
 
-Now, let's try and see if we can figure out what's going on here, and maybe start making this game actually ours.
 # The Godot Editor
 
 If this is your first experience with Godot, now is a good time to:
@@ -86,6 +87,7 @@ If this is your first experience with Godot, now is a good time to:
 This is a pretty full featured game already, as evidenced by the stuff already in *FileSystem* and the already loaded scene "main".
 
 This guide, however, is about as hands on as they come, so let's not get distracted by all of this just yet. Let's try and **change some stuff**.
+
 # Looking around in 3D
 
 While the controls in the game are pretty typical, navigating the 3D view is a little more complex, so to get you started here's a few tips:
