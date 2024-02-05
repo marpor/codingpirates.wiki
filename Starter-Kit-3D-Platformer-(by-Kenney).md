@@ -117,7 +117,7 @@ When selected it should look like this:
 
 *If nothing happens, you may have accidentally pressed W without the right mouse button clicked, and changed to Move Mode. Click Q or the selection arrow to get back to Selection Mode, and try again.*
 
-![godot_move_mode](https://github.com/marpor/codingpirates/assets/8584446/7ddd3cf8-06d1-48fd-9f22-88c07666f47d)
+![godot_move_mode](https://github.com/marpor/codingpirates/assets/8584446/31554477-dcba-47a1-b19f-79bfc40cd6ad)
 
 * Press F to Focus on the coin
 * Click and drag the *green* arrow to move the coin upwards.
