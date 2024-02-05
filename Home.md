@@ -6,7 +6,7 @@ Jeg bruger denne Wiki til at dele forskellige materialer jeg bruger på mine Cod
 # Godot
 
 
-* [[3D Platformer Starter Kit]]
+* [[3D Platformer Quick Start]]
 * [Your First 2D Game](https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html)
 * [Your First 3D Game](https://docs.godotengine.org/en/stable/getting_started/first_3d_game/index.html)
 * [Godot's Hidden Level/Map Editor](https://www.youtube.com/watch?v=BUjCtwLO0S8) (YouTube. Godot 3, men burde være OK til 4 også)
