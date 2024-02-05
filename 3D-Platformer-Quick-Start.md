@@ -1,5 +1,4 @@
-This is a short guide to show you how to get started with the 3D Platformer Starter Kit by Kenney.
-
+This is a short guide to show you how to get started with Godot _quickly_, using the 3D Platformer Starter Kit by Kenney.
 
 
 # Godot?
