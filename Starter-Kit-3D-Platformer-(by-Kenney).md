@@ -133,9 +133,6 @@ While the controls in the game are pretty typical, navigating the 3D view is a l
 * Shift + middle mouse button to pan the view
 * Mouse wheel to zoom in/out
 * F key to focus selection (try this if you get lost!)
-# Changing things
-
-Ok, what would be a fun thing to try first?
 
 
 
@@ -143,7 +140,7 @@ Ok, what would be a fun thing to try first?
 
 
 
-Let's try to move that coin next to the player up a bit so we have to jump to get it.
+Next, let's try to move that coin next to the player up a bit so we have to jump to get it.
 
 * Click the coin to select it
 
